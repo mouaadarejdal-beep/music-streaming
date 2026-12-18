@@ -66,6 +66,14 @@ class ABRCatalogue:
 
         if initiale <= fin:
             self._parcours_intervalle(noeud.droite, debut, fin, resultats)
+    def hauteur(self):
+        """Retourne la hauteur de l'arbre (0 si vide, 1 pour une seule racine)."""
+        return self._hauteur_rec(self.racine)
+
+    def _hauteur_rec(self, noeud):
+        if noeud is None:
+            return 0
+        return 1 + max(self._hauteur_rec(noeud.gauche), self._hauteur_rec(noeud.droite))
 if __name__ == "__main__":
     from catalogue import generer_catalogue
 
@@ -80,3 +88,27 @@ if __name__ == "__main__":
 
     print(f"Morceaux trouvés pour 'Artiste 42' : {len(trouves)}")
     print(f"Artistes de A à C ({len(entre_a_c)}) : {entre_a_c[:8]}")
+    import time
+
+    taille_test = 1_000
+    base = generer_catalogue(taille_test)
+
+    abr_aleatoire = ABRCatalogue()
+    for m in base:
+        abr_aleatoire.inserer(m)
+
+    tries = sorted(base, key=lambda m: m["artiste"].lower())
+    abr_trie = ABRCatalogue()
+    for m in tries:
+        abr_trie.inserer(m)
+
+    t0 = time.perf_counter()
+    abr_aleatoire.rechercher_artiste("Artiste 499")
+    t_alea_ms = (time.perf_counter() - t0) * 1000
+
+    t0 = time.perf_counter()
+    abr_trie.rechercher_artiste("Artiste 499")
+    t_trie_ms = (time.perf_counter() - t0) * 1000
+
+    print(f"Aléatoire -> hauteur: {abr_aleatoire.hauteur()} | recherche: {t_alea_ms:.4f} ms")
+    print(f"Déjà trié -> hauteur: {abr_trie.hauteur()} | recherche: {t_trie_ms:.4f} ms")
