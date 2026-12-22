@@ -15,6 +15,7 @@ python main.py                          # démonstration complète (50 000 morce
 python main.py --morceaux 1000000       # à l'échelle du million
 python main.py --reel                   # 500 vrais morceaux (data/morceaux.csv)
 python -m data.telecharger_pochettes    # pochettes en local, pour l'usage hors ligne
+python -m web.server                    # application web : http://localhost:8000
 python -m unittest                      # tests
 python -m benchmarks.run --max 1000000  # mesures de performance (tableaux Markdown)
 ```
@@ -29,6 +30,7 @@ python -m benchmarks.run --max 1000000  # mesures de performance (tableaux Markd
 | `catalog/` | **Piste 1** : recherche naïve, ABR par artiste, tri fusion, fusion multi-serveurs |
 | `player/` | **Piste 2** : file FIFO, pile, playlist doublement chaînée, tas et top-k, table de hachage, `Lecteur` |
 | `recommendation/` | **Piste 3** : playlist gloutonne, playlist optimale de 60 min (DP), graphe (Dijkstra, communautés), moteur de recommandation |
+| `web/` | application web : serveur `http.server` (API JSON branchée sur nos algorithmes) et interface HTML/CSS/JS (lecteur, playlists, playlist 60 min, explorer, quiz) |
 | `benchmarks/run.py` | comparaison des performances |
 | `tests/` | tests unitaires |
 

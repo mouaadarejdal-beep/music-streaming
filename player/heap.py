@@ -108,6 +108,11 @@ class FilePriorite:
     def est_vide(self):
         return self._tas.est_vide()
 
+    def en_ordre(self):
+        """Éléments dans l'ordre où ils sortiraient, sans modifier la file. O(n log n)."""
+        copie = Tas(cle=self._tas._cle, min=False, elements=self._tas._t)
+        return [copie.extraire()[2] for _ in range(len(copie))]
+
     def __len__(self):
         return len(self._tas)
 

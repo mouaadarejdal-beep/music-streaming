@@ -110,6 +110,8 @@ class TestTas(unittest.TestCase):
         fp = FilePriorite()
         for nom, prio in [("a", 1), ("b", 5), ("c", 1), ("d", 5)]:
             fp.ajouter(nom, prio)
+        self.assertEqual(fp.en_ordre(), ["b", "d", "a", "c"])
+        self.assertEqual(len(fp), 4)
         self.assertEqual([fp.extraire() for _ in range(4)], ["b", "d", "a", "c"])
 
     def test_top_k(self):
