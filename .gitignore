@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Pochettes téléchargées (data/telecharger_pochettes.py)
+data/pochettes/

@@ -1,0 +1,60 @@
+description: Projet 8 — Music Streaming
+
+Notre objectif est de développer une application musicale inspirée de Spotify, en utilisant les algorithmes et structures de données étudiés en cours.
+
+Nous allons générer un catalogue fictif allant jusqu'à un million de morceaux, avec des utilisateurs et des historiques d'écoute.
+
+Les fonctionnalités principales :
+- Recherche de morceaux et d'artistes.
+- Gestion des playlists, de la file de lecture et de l'historique.
+- Classement des morceaux les plus écoutés.
+- Génération de playlists optimisées.
+- Recommandations musicales personnalisées.
+- Comparaison des performances des algorithmes.
+
+
+les taches: 
+1 — Catalogue et recherche
+Séances 1, 3 et 4- Recherche naïve et mesures de performance.
+- Arbre binaire de recherche (ABR).
+- Tri rapide ou tri fusion.
+- Fusion des classements de plusieurs serveurs.
+
+
+2 — Gestion de la lecture
+Séances 2, 3 et 4- File d'attente des morceaux (FIFO).
+- Pile pour l'historique (LIFO).
+- Liste chaînée pour les playlists.
+- Tas pour le Top 10 et les priorités de lecture.
+- Table de hachage pour les profils et compteurs.
+
+
+3 — Données et recommandations
+Séances 5 et 6- Génération des données synthétiques.
+- Algorithme glouton.
+- Programmation dynamique (playlist de 60 minutes).
+- Graphe des goûts musicaux.
+- Recommandations, chemins les plus courts et communautés.
+
+structures v1: music-streaming/
+├── main.py
+├── models.py
+├── data/
+│   └── generator.py
+├── catalog/
+│   ├── search.py
+│   ├── bst.py
+│   └── sorting.py
+├── player/
+│   ├── queue.py
+│   ├── stack.py
+│   ├── playlist.py
+│   ├── heap.py
+│   └── hash_table.py
+├── recommendation/
+│   ├── greedy.py
+│   ├── dynamic.py
+│   └── graph.py
+├── benchmarks/
+├── tests/
+└── README.md

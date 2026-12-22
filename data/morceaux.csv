@@ -1,0 +1,501 @@
+id,titre,artiste,album,duree,genre,pochette,deezer_id
+0,Patient Zero,Taylor Swift,The Life of a Showgirl: The Encore,225,Pop,https://cdn-images.dzcdn.net/images/cover/3b43f946f6478daf5233a41414c34067/500x500-000000-80-0-0.jpg,4304169612
+1,The Fate of Ophelia,Taylor Swift,The Life of a Showgirl,226,Pop,https://cdn-images.dzcdn.net/images/cover/d0bed55a0efb3c5c3ddb3dacda67d9b3/500x500-000000-80-0-0.jpg,3579685431
+2,Opalite,Taylor Swift,The Life of a Showgirl,235,Pop,https://cdn-images.dzcdn.net/images/cover/d0bed55a0efb3c5c3ddb3dacda67d9b3/500x500-000000-80-0-0.jpg,3579685451
+3,Cruel Summer,Taylor Swift,Lover,178,Pop,https://cdn-images.dzcdn.net/images/cover/6111c5ab9729c8eac47883e4e50e9cf8/500x500-000000-80-0-0.jpg,737967292
+4,Blank Space,Taylor Swift,1989 (Deluxe),232,Pop,https://cdn-images.dzcdn.net/images/cover/68b4e986958b17f05b062ffa8d7ae114/500x500-000000-80-0-0.jpg,89077547
+5,Elizabeth Taylor,Taylor Swift,The Life of a Showgirl,208,Pop,https://cdn-images.dzcdn.net/images/cover/d0bed55a0efb3c5c3ddb3dacda67d9b3/500x500-000000-80-0-0.jpg,3579685441
+6,Go Easy,Dua Lipa,Grand Theft Auto VI: The Album,191,Pop,https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/500x500-000000-80-0-0.jpg,4343840842
+7,Training Season,Dua Lipa,Training Season,209,Pop,https://cdn-images.dzcdn.net/images/cover/d2d717350a1f2fcc7ef9fb01eb84163f/500x500-000000-80-0-0.jpg,2661514912
+8,Levitating,Dua Lipa,Future Nostalgia,203,Pop,https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/500x500-000000-80-0-0.jpg,1124841682
+9,Training Season (Live from the Royal Albert Hall),Dua Lipa,Dua Lipa - Live from the Royal Albert Hall,220,Pop,https://cdn-images.dzcdn.net/images/cover/512ac88bf6636663303b73c3860d915b/500x500-000000-80-0-0.jpg,3113200541
+10,Love Again,Dua Lipa,Future Nostalgia,258,Pop,https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/500x500-000000-80-0-0.jpg,1124841712
+11,New Rules,Dua Lipa,Dua Lipa (Deluxe),209,Pop,https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/500x500-000000-80-0-0.jpg,366297921
+12,hate that i made you love me,Ariana Grande,hate that i made you love me,198,Pop,https://cdn-images.dzcdn.net/images/cover/020b1804e8c8a2aba6770f5b2763847b/500x500-000000-80-0-0.jpg,4045817471
+13,Last Christmas,Ariana Grande,Christmas Kisses,204,Pop,https://cdn-images.dzcdn.net/images/cover/34120edce93101faad1ec7d0a3776c23/500x500-000000-80-0-0.jpg,73248264
+14,7 rings,Ariana Grande,"thank u, next",178,Pop,https://cdn-images.dzcdn.net/images/cover/49e86e935da829b44cb5ffae16826e55/500x500-000000-80-0-0.jpg,629899842
+15,Love Me Harder,Ariana Grande,The Highlights,236,Pop,https://cdn-images.dzcdn.net/images/cover/7c5999407b612875c906d7ded6358664/500x500-000000-80-0-0.jpg,1225758672
+16,One Last Time,Ariana Grande,My Everything,197,Pop,https://cdn-images.dzcdn.net/images/cover/526cd274778c1d5626fa4749d021efa9/500x500-000000-80-0-0.jpg,83806344
+17,Into You,Ariana Grande,Dangerous Woman,244,Pop,https://cdn-images.dzcdn.net/images/cover/1a8f399e9ddbb8ec2530232c0dfd953f/500x500-000000-80-0-0.jpg,1375215242
+18,Don't Stop The Music,Rihanna,Good Girl Gone Bad: Reloaded,267,Pop,https://cdn-images.dzcdn.net/images/cover/91276466fbc876d96be9e6926060af60/500x500-000000-80-0-0.jpg,925108
+19,We Found Love,Rihanna,Talk That Talk (Deluxe),216,Pop,https://cdn-images.dzcdn.net/images/cover/5199f89d5113a83b5086463d5d0c9415/500x500-000000-80-0-0.jpg,14525574
+20,Umbrella,Rihanna,Good Girl Gone Bad: Reloaded,275,Pop,https://cdn-images.dzcdn.net/images/cover/91276466fbc876d96be9e6926060af60/500x500-000000-80-0-0.jpg,925106
+21,Stay,Rihanna,Unapologetic (Deluxe),241,Pop,https://cdn-images.dzcdn.net/images/cover/246fb21e05da3d1460eb147123bb906b/500x500-000000-80-0-0.jpg,62376291
+22,S&M,Rihanna,Loud,243,Pop,https://cdn-images.dzcdn.net/images/cover/3a12c64bb52a167944783878ffe41f02/500x500-000000-80-0-0.jpg,13529559
+23,Only Girl (In The World),Rihanna,Loud,235,Pop,https://cdn-images.dzcdn.net/images/cover/3a12c64bb52a167944783878ffe41f02/500x500-000000-80-0-0.jpg,13529563
+24,Beauty And A Beat,Justin Bieber,Believe (Deluxe Edition),228,Pop,https://cdn-images.dzcdn.net/images/cover/312ece7b31fb86c7a13afd757e99437c/500x500-000000-80-0-0.jpg,37027991
+25,Love Yourself,Justin Bieber,2000's Pop Hits,234,Pop,https://cdn-images.dzcdn.net/images/cover/ba457667f2aab39a47076d11708d47a9/500x500-000000-80-0-0.jpg,1005363892
+26,DAISIES,Justin Bieber,SWAG,176,Pop,https://cdn-images.dzcdn.net/images/cover/d0f4411377c5b6a81cdf18d9587a7641/500x500-000000-80-0-0.jpg,3454558661
+27,What Do You Mean?,Justin Bieber,Purpose (Deluxe),205,Pop,https://cdn-images.dzcdn.net/images/cover/630dac452c415d86e6f4e6c542d2bea6/500x500-000000-80-0-0.jpg,112685704
+28,Confident,Justin Bieber,Journals,248,Pop,https://cdn-images.dzcdn.net/images/cover/3e8aab499d0ea00c411a27521ba3bbe6/500x500-000000-80-0-0.jpg,78671337
+29,Overboard,Justin Bieber,My World 2.0,251,Pop,https://cdn-images.dzcdn.net/images/cover/39aa26b45fa69cd89b8ef1a46f106c43/500x500-000000-80-0-0.jpg,5606975
+30,Perfect,Ed Sheeran,÷ (Deluxe),263,Pop,https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/500x500-000000-80-0-0.jpg,142986206
+31,Thinking out Loud,Ed Sheeran,x (Deluxe Edition),281,Pop,https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/500x500-000000-80-0-0.jpg,79875064
+32,Photograph,Ed Sheeran,x (Deluxe Edition),259,Pop,https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/500x500-000000-80-0-0.jpg,79875054
+33,Under the Tree (from “That Christmas”),Ed Sheeran,Under the Tree (from “That Christmas”),242,Pop,https://cdn-images.dzcdn.net/images/cover/0e6f047ff8740cecd0a7c9f3b17eff91/500x500-000000-80-0-0.jpg,3104733101
+34,Merry Christmas,Ed Sheeran,Merry Christmas,208,Pop,https://cdn-images.dzcdn.net/images/cover/dfa891eb4f7c64820806e9469c505d96/500x500-000000-80-0-0.jpg,1568002692
+35,Camera,Ed Sheeran,Play,215,Pop,https://cdn-images.dzcdn.net/images/cover/09f34007fcf245de7ef8f67d2173ee6e/500x500-000000-80-0-0.jpg,3537311621
+36,BIRDS OF A FEATHER,Billie Eilish,HIT ME HARD AND SOFT,210,Pop,https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/500x500-000000-80-0-0.jpg,2801558052
+37,WILDFLOWER,Billie Eilish,HIT ME HARD AND SOFT,261,Pop,https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/500x500-000000-80-0-0.jpg,2801558062
+38,CHIHIRO,Billie Eilish,HIT ME HARD AND SOFT,303,Pop,https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/500x500-000000-80-0-0.jpg,2801558042
+39,when the party's over,Billie Eilish,"WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",199,Pop,https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/500x500-000000-80-0-0.jpg,655095962
+40,"What Was I Made For? [From The Motion Picture ""Barbie""]",Billie Eilish,"What Was I Made For? [From The Motion Picture ""Barbie""]",222,Pop,https://cdn-images.dzcdn.net/images/cover/2562b8d68b75635bb2d4b92dc7ed9ab5/500x500-000000-80-0-0.jpg,2366043655
+41,lovely,Billie Eilish,lovely,199,Pop,https://cdn-images.dzcdn.net/images/cover/910033ba5cd64291a921061c8e8ba85a/500x500-000000-80-0-0.jpg,486928932
+42,Set Fire to the Rain,Adele,21,242,Pop,https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/500x500-000000-80-0-0.jpg,8086130
+43,Someone Like You,Adele,21,285,Pop,https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/500x500-000000-80-0-0.jpg,8086136
+44,Rolling in the Deep,Adele,21,228,Pop,https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/500x500-000000-80-0-0.jpg,8086126
+45,Lovesong,Adele,21,316,Pop,https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/500x500-000000-80-0-0.jpg,8086135
+46,Skyfall,Adele,Skyfall,286,Pop,https://cdn-images.dzcdn.net/images/cover/81e6d7baa7f47b804704922412e7a014/500x500-000000-80-0-0.jpg,82715364
+47,Hometown Glory,Adele,19,271,Pop,https://cdn-images.dzcdn.net/images/cover/c396bb2d73c016d7a1ffdaca77b5c255/500x500-000000-80-0-0.jpg,940355
+48,Locked out of Heaven,Bruno Mars,Unorthodox Jukebox,233,Pop,https://cdn-images.dzcdn.net/images/cover/2ae8e9f1714cc6cc9393f7873008f45c/500x500-000000-80-0-0.jpg,62724015
+49,When I Was Your Man,Bruno Mars,Unorthodox Jukebox,213,Pop,https://cdn-images.dzcdn.net/images/cover/2ae8e9f1714cc6cc9393f7873008f45c/500x500-000000-80-0-0.jpg,62724019
+50,I Just Might,Bruno Mars,I Just Might,212,Pop,https://cdn-images.dzcdn.net/images/cover/d68fc5f1f260273691180b9f4b77b354/500x500-000000-80-0-0.jpg,3763842212
+51,Risk It All,Bruno Mars,The Romantic,204,Pop,https://cdn-images.dzcdn.net/images/cover/d68fc5f1f260273691180b9f4b77b354/500x500-000000-80-0-0.jpg,3867905081
+52,24K Magic,Bruno Mars,24K Magic,225,Pop,https://cdn-images.dzcdn.net/images/cover/012b27906b430a37ec1d8f793d5c4fa6/500x500-000000-80-0-0.jpg,136336110
+53,On My Soul,Bruno Mars,The Romantic,174,Pop,https://cdn-images.dzcdn.net/images/cover/d68fc5f1f260273691180b9f4b77b354/500x500-000000-80-0-0.jpg,3867905131
+54,Legendary Lovers,Katy Perry,PRISM (Deluxe),224,Pop,https://cdn-images.dzcdn.net/images/cover/fe781ecd9879a82beed80f6d3e80745b/500x500-000000-80-0-0.jpg,71645432
+55,The One That Got Away,Katy Perry,Teenage Dream: The Complete Confection,227,Pop,https://cdn-images.dzcdn.net/images/cover/99578b0bb8c838383c414a5b62b5e15d/500x500-000000-80-0-0.jpg,17135114
+56,I Kissed A Girl,Katy Perry,One Of The Boys,180,Pop,https://cdn-images.dzcdn.net/images/cover/ef17ef6218f9a5d42b2cbd5d4eeed25f/500x500-000000-80-0-0.jpg,441805332
+57,Dark Horse,Katy Perry,PRISM (Deluxe),215,Pop,https://cdn-images.dzcdn.net/images/cover/fe781ecd9879a82beed80f6d3e80745b/500x500-000000-80-0-0.jpg,71645436
+58,Last Friday Night (T.G.I.F.),Katy Perry,Teenage Dream: The Complete Confection,231,Pop,https://cdn-images.dzcdn.net/images/cover/99578b0bb8c838383c414a5b62b5e15d/500x500-000000-80-0-0.jpg,17135109
+59,Roar,Katy Perry,PRISM (Deluxe),223,Pop,https://cdn-images.dzcdn.net/images/cover/fe781ecd9879a82beed80f6d3e80745b/500x500-000000-80-0-0.jpg,71645431
+60,Die With A Smile,Lady Gaga,Die With A Smile,250,Pop,https://cdn-images.dzcdn.net/images/cover/4bd5903f4ce8f2601916bfadb44efe8a/500x500-000000-80-0-0.jpg,2947516331
+61,Shallow,Lady Gaga,A Star Is Born Soundtrack,216,Pop,https://cdn-images.dzcdn.net/images/cover/88a8288e14f61ffa39c14ac2ef9210d8/500x500-000000-80-0-0.jpg,561856742
+62,"Oh, When The Saints",Lady Gaga,Harlequin,223,Pop,https://cdn-images.dzcdn.net/images/cover/ccb1df300d343dad1b47d4508b21cdee/500x500-000000-80-0-0.jpg,3017033871
+63,Always Remember Us This Way,Lady Gaga,A Star Is Born Soundtrack,210,Pop,https://cdn-images.dzcdn.net/images/cover/88a8288e14f61ffa39c14ac2ef9210d8/500x500-000000-80-0-0.jpg,561856792
+64,Paparazzi,Lady Gaga,The Fame Monster (International Deluxe),208,Pop,https://cdn-images.dzcdn.net/images/cover/62f368993ddb68c5364cd03221d07ac6/500x500-000000-80-0-0.jpg,4709950
+65,Abracadabra,Lady Gaga,Abracadabra,223,Pop,https://cdn-images.dzcdn.net/images/cover/2a769f6f0cce0ca9e129ce4b61f83973/500x500-000000-80-0-0.jpg,3214169391
+66,Billie Jean,Michael Jackson,Michael Jackson's This Is It,293,Pop,https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg,4603408
+67,Beat It,Michael Jackson,Michael Jackson's This Is It,258,Pop,https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg,4763165
+68,Smooth Criminal (Remastered Radio Edit),Michael Jackson,Michael Jackson's This Is It,251,Pop,https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg,4603400
+69,They Don't Care About Us (Remastered Version),Michael Jackson,Michael Jackson's This Is It,284,Pop,https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/500x500-000000-80-0-0.jpg,4603398
+70,Thriller,Michael Jackson,Thriller 25 Super Deluxe Edition,358,Pop,https://cdn-images.dzcdn.net/images/cover/92a024220a9532489c75c9d994835697/500x500-000000-80-0-0.jpg,555639
+71,Don't Stop 'Til You Get Enough,Michael Jackson,Off the Wall,364,Pop,https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/500x500-000000-80-0-0.jpg,15586296
+72,Dai Dai,Shakira,Dai Dai,223,Pop,https://cdn-images.dzcdn.net/images/cover/a7f9bae0243c512059298a68d09f45a1/500x500-000000-80-0-0.jpg,4015341011
+73,Waka Waka (This Time for Africa) (feat. Freshlyground),Shakira,Party Hits: Summer Edition,203,Pop,https://cdn-images.dzcdn.net/images/cover/f32ed89fa129b1da7e2b5bb6cdec6980/500x500-000000-80-0-0.jpg,68473089
+74,Hips Don't Lie (feat. Wyclef Jean),Shakira,Filtr presents R&B Party,221,Pop,https://cdn-images.dzcdn.net/images/cover/0e4b8c4332328521ec4ed16b4b9e26b1/500x500-000000-80-0-0.jpg,88897841
+75,"Whenever, Wherever",Shakira,Laundry Service,196,Pop,https://cdn-images.dzcdn.net/images/cover/3c50690401eed099df05e72f5080af1b/500x500-000000-80-0-0.jpg,15211178
+76,Chantaje (feat. Maluma),Shakira,El Dorado,195,Pop,https://cdn-images.dzcdn.net/images/cover/c27b4d011105cd0b3c4aeb286671cbc4/500x500-000000-80-0-0.jpg,364957401
+77,Can't Remember to Forget You (feat. Rihanna),Shakira,Shakira. (Expanded Edition) (Spanish Version),207,Pop,https://cdn-images.dzcdn.net/images/cover/e38e706586ff79d1c6e17aa3c9f39420/500x500-000000-80-0-0.jpg,76066883
+78,Viva La Vida,Coldplay,Viva La Vida or Death and All His Friends,242,Pop,https://cdn-images.dzcdn.net/images/cover/eede3cd0dc3a5a87c7a5b1085b022e2d/500x500-000000-80-0-0.jpg,3157972
+79,The Scientist,Coldplay,A Rush of Blood to the Head,309,Pop,https://cdn-images.dzcdn.net/images/cover/5ba1787e1ec36dbbca38ff01fea8fb21/500x500-000000-80-0-0.jpg,3098840
+80,Yellow,Coldplay,Parachutes,266,Pop,https://cdn-images.dzcdn.net/images/cover/970dce98eeea6729244c0ae71707a83d/500x500-000000-80-0-0.jpg,3128096
+81,Hymn for the Weekend,Coldplay,A Head Full of Dreams,258,Pop,https://cdn-images.dzcdn.net/images/cover/5df065fdcbaffd0f83d09789bad9d2db/500x500-000000-80-0-0.jpg,114811546
+82,Clocks,Coldplay,A Rush of Blood to the Head,307,Pop,https://cdn-images.dzcdn.net/images/cover/5ba1787e1ec36dbbca38ff01fea8fb21/500x500-000000-80-0-0.jpg,3098841
+83,Paradise,Coldplay,Mylo Xyloto,278,Pop,https://cdn-images.dzcdn.net/images/cover/e0dd8263dfed37c50a868abbf65fd7da/500x500-000000-80-0-0.jpg,14299589
+84,Thank God It's Christmas,Queen,Greatest Hits III,259,Rock,https://cdn-images.dzcdn.net/images/cover/ab2e63f5958049e7c8eb48a11596b002/500x500-000000-80-0-0.jpg,4092348411
+85,Bohemian Rhapsody,Queen,A Night At The Opera,354,Rock,https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/500x500-000000-80-0-0.jpg,4091937401
+86,Don't Stop Me Now,Queen,Jazz,212,Rock,https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/500x500-000000-80-0-0.jpg,4092329741
+87,Under Pressure (feat. David Bowie),Queen,Hot Space (Deluxe Edition),247,Rock,https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/500x500-000000-80-0-0.jpg,4091932171
+88,Another One Bites The Dust,Queen,The Game,217,Rock,https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/500x500-000000-80-0-0.jpg,4092324041
+89,The Show Must Go On,Queen,Greatest Hits II,264,Rock,https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/500x500-000000-80-0-0.jpg,4092326741
+90,Let It Be (Remastered 2009),The Beatles,Let It Be (Remastered 2009),243,Rock,https://cdn-images.dzcdn.net/images/cover/fcf05300b7c17ec77a6d01028a4bef61/500x500-000000-80-0-0.jpg,116348656
+91,Here Comes The Sun (Remastered 2009),The Beatles,Abbey Road (Remastered 2009),184,Rock,https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg,116348464
+92,Hey Jude (Remastered 2015),The Beatles,1 (Remastered 2015),429,Rock,https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg,116348632
+93,Come Together (Remastered 2009),The Beatles,Abbey Road (Remastered 2009),258,Rock,https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg,116348452
+94,Help! (Remastered 2015),The Beatles,1 (Remastered 2015),137,Rock,https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg,116348610
+95,Yesterday (Remastered 2015),The Beatles,1 (Remastered 2015),123,Rock,https://cdn-images.dzcdn.net/images/cover/c65b3bd84e81056e060be144381c06c8/500x500-000000-80-0-0.jpg,116348612
+96,Smells Like Teen Spirit,Nirvana,Nirvana,301,Rock,https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/500x500-000000-80-0-0.jpg,529900471
+97,Come As You Are (Remastered 2021),Nirvana,Nevermind (30th Anniversary Super Deluxe),218,Rock,https://cdn-images.dzcdn.net/images/cover/10e6b28ed3ec7c157844b3187d0ac2f4/500x500-000000-80-0-0.jpg,1543592132
+98,The Man Who Sold The World (Live),Nirvana,MTV Unplugged In New York,260,Rock,https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/500x500-000000-80-0-0.jpg,1105736
+99,Lithium,Nirvana,Nirvana,255,Rock,https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/500x500-000000-80-0-0.jpg,529900491
+100,Something In The Way (Remastered 2021),Nirvana,Nevermind (30th Anniversary Super Deluxe),231,Rock,https://cdn-images.dzcdn.net/images/cover/10e6b28ed3ec7c157844b3187d0ac2f4/500x500-000000-80-0-0.jpg,1543592232
+101,Heart-Shaped Box,Nirvana,In Utero,281,Rock,https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg,70466227
+102,Back In Black,AC/DC,Back In Black,253,Rock,https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/500x500-000000-80-0-0.jpg,92720046
+103,Thunderstruck,AC/DC,The Razors Edge,292,Rock,https://cdn-images.dzcdn.net/images/cover/e715766b21a8db6076f6a9a89e25cf82/500x500-000000-80-0-0.jpg,92720102
+104,Highway to Hell,AC/DC,Highway to Hell,206,Rock,https://cdn-images.dzcdn.net/images/cover/de48d988a82fc401f4b9bafc2639f7d0/500x500-000000-80-0-0.jpg,92719900
+105,Hells Bells,AC/DC,Back In Black,309,Rock,https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/500x500-000000-80-0-0.jpg,92720036
+106,T.N.T.,AC/DC,High Voltage,214,Rock,https://cdn-images.dzcdn.net/images/cover/ba5eaf2f3a49768164d0728b7ba64372/500x500-000000-80-0-0.jpg,92720006
+107,You Shook Me All Night Long,AC/DC,Back In Black,208,Rock,https://cdn-images.dzcdn.net/images/cover/41041b14873956eff0459c8ea2c296a8/500x500-000000-80-0-0.jpg,92720048
+108,Stairway to Heaven (Remaster),Led Zeppelin,Led Zeppelin IV (Deluxe Edition),482,Rock,https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/500x500-000000-80-0-0.jpg,88003859
+109,Whole Lotta Love (Remaster),Led Zeppelin,Led Zeppelin II (Deluxe Edition),334,Rock,https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/500x500-000000-80-0-0.jpg,78671026
+110,Immigrant Song (Remaster),Led Zeppelin,Led Zeppelin III (Deluxe Edition),146,Rock,https://cdn-images.dzcdn.net/images/cover/37788af586af4ab83c7cfdc6fe4ad3bc/500x500-000000-80-0-0.jpg,78652582
+111,Kashmir (Remaster),Led Zeppelin,Led Zeppelin x Led Zeppelin,517,Rock,https://cdn-images.dzcdn.net/images/cover/bf6394fd785568147dc6a0a27ebf1bc3/500x500-000000-80-0-0.jpg,558728722
+112,Black Dog (Remaster),Led Zeppelin,Led Zeppelin IV (Remaster),295,Rock,https://cdn-images.dzcdn.net/images/cover/2047754dc07232def42ec26a9a854544/500x500-000000-80-0-0.jpg,111628780
+113,Babe I'm Gonna Leave You (Remaster),Led Zeppelin,Led Zeppelin (Remaster),402,Rock,https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/500x500-000000-80-0-0.jpg,78621536
+114,Wish You Were Here,Pink Floyd,Wish You Were Here,334,Rock,https://cdn-images.dzcdn.net/images/cover/cb029c785b8d0cd624ddee9d4127ceff/500x500-000000-80-0-0.jpg,116914042
+115,Time,Pink Floyd,The Dark Side of the Moon,422,Rock,https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/500x500-000000-80-0-0.jpg,116914022
+116,"Another Brick in the Wall, Pt. 2",Pink Floyd,The Wall,238,Rock,https://cdn-images.dzcdn.net/images/cover/2bea643b92a8fc6b19a23756f718cbd4/500x500-000000-80-0-0.jpg,116914094
+117,Shine On You Crazy Diamond (Pts. 1-5),Pink Floyd,Wish You Were Here,812,Rock,https://cdn-images.dzcdn.net/images/cover/cb029c785b8d0cd624ddee9d4127ceff/500x500-000000-80-0-0.jpg,116914036
+118,Money,Pink Floyd,The Dark Side of the Moon,380,Rock,https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/500x500-000000-80-0-0.jpg,116914026
+119,The Great Gig in the Sky,Pink Floyd,The Dark Side of the Moon,284,Rock,https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/500x500-000000-80-0-0.jpg,116914024
+120,"Paint It, Black",The Rolling Stones,Big Hits (High Tide and Green Grass),202,Rock,https://cdn-images.dzcdn.net/images/cover/3aed94e2a791cd0f1a3ec5c306f65e9e/500x500-000000-80-0-0.jpg,7818900
+121,Start Me Up (Remastered 2009),The Rolling Stones,Honk (Deluxe),211,Rock,https://cdn-images.dzcdn.net/images/cover/397ec2085a4944e3a93bb6e8c9eaf6de/500x500-000000-80-0-0.jpg,939812762
+122,Sympathy For The Devil,The Rolling Stones,Beggars Banquet,377,Rock,https://cdn-images.dzcdn.net/images/cover/007ca308040f3efeff845f2fb4e87a2a/500x500-000000-80-0-0.jpg,9956063
+123,(I Can't Get No) Satisfaction (Mono),The Rolling Stones,Singles 1965-1967,224,Rock,https://cdn-images.dzcdn.net/images/cover/0d3be6936cd5a5e81db72f04ed75e4fb/500x500-000000-80-0-0.jpg,7677778
+124,Miss You (Remastered),The Rolling Stones,Some Girls (Deluxe Version),288,Rock,https://cdn-images.dzcdn.net/images/cover/4daeaee9a15329dc861f62976d0cbb7c/500x500-000000-80-0-0.jpg,14458087
+125,Wild Horses (2009 Mix),The Rolling Stones,Sticky Fingers (Super Deluxe),340,Rock,https://cdn-images.dzcdn.net/images/cover/963a30f74c05a9fe130b3ba0b6765c43/500x500-000000-80-0-0.jpg,100914862
+126,Do I Wanna Know?,Arctic Monkeys,AM,272,Rock,https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg,70322130
+127,I Wanna Be Yours,Arctic Monkeys,AM,183,Rock,https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg,70322142
+128,505,Arctic Monkeys,Favourite Worst Nightmare,253,Rock,https://cdn-images.dzcdn.net/images/cover/d7a4f9f1af8736457de34f28d50ef496/500x500-000000-80-0-0.jpg,4315389
+129,R U Mine?,Arctic Monkeys,AM,201,Rock,https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg,70322132
+130,Why'd You Only Call Me When You're High?,Arctic Monkeys,AM,161,Rock,https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg,70322139
+131,No. 1 Party Anthem,Arctic Monkeys,AM,243,Rock,https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg,70322136
+132,In the End,Linkin Park,Hybrid Theory (Bonus Edition),216,Rock,https://cdn-images.dzcdn.net/images/cover/033a271b5ec10842c287827c39244fb5/500x500-000000-80-0-0.jpg,676183
+133,Numb,Linkin Park,Meteora (Bonus Edition),187,Rock,https://cdn-images.dzcdn.net/images/cover/44df4f6fb2534768f4924365c103d0f7/500x500-000000-80-0-0.jpg,677232
+134,Faint,Linkin Park,Meteora,162,Rock,https://cdn-images.dzcdn.net/images/cover/882448ab63952aa16e502c82db2df160/500x500-000000-80-0-0.jpg,14628999
+135,What I've Done,Linkin Park,Minutes to Midnight,205,Rock,https://cdn-images.dzcdn.net/images/cover/2dd699adcd68089f49f3ab558a2bd296/500x500-000000-80-0-0.jpg,676847
+136,Somewhere I Belong,Linkin Park,Meteora,213,Rock,https://cdn-images.dzcdn.net/images/cover/882448ab63952aa16e502c82db2df160/500x500-000000-80-0-0.jpg,14628995
+137,Breaking the Habit,Linkin Park,Meteora (Bonus Edition),196,Rock,https://cdn-images.dzcdn.net/images/cover/44df4f6fb2534768f4924365c103d0f7/500x500-000000-80-0-0.jpg,677219
+138,Californication,Red Hot Chili Peppers,Californication (Deluxe Edition),329,Rock,https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg,725274
+139,Can't Stop,Red Hot Chili Peppers,By the Way (Deluxe Edition),269,Rock,https://cdn-images.dzcdn.net/images/cover/49b073f55550d41055e02c493f9a7d39/500x500-000000-80-0-0.jpg,725971
+140,Under the Bridge,Red Hot Chili Peppers,Blood Sugar Sex Magik (Deluxe Edition),264,Rock,https://cdn-images.dzcdn.net/images/cover/5d7af03204d679ef877b9033d279d8bd/500x500-000000-80-0-0.jpg,725850
+141,Snow (Hey Oh),Red Hot Chili Peppers,Stadium Arcadium,334,Rock,https://cdn-images.dzcdn.net/images/cover/a3a4028b1192c50d82a579439cbfc4af/500x500-000000-80-0-0.jpg,680518
+142,Otherside,Red Hot Chili Peppers,Californication (Deluxe Edition),255,Rock,https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg,725261
+143,Scar Tissue,Red Hot Chili Peppers,Californication (Deluxe Edition),215,Rock,https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg,725254
+144,Creep,Radiohead,Pablo Honey,238,Rock,https://cdn-images.dzcdn.net/images/cover/1dd56fd8824492e1a5106c99a00a85ec/500x500-000000-80-0-0.jpg,138547415
+145,No Surprises,Radiohead,No Surprises,229,Rock,https://cdn-images.dzcdn.net/images/cover/7a378976d3ff1b1fd7b21ee0c7f95fa5/500x500-000000-80-0-0.jpg,138539157
+146,Let Down,Radiohead,OK Computer,299,Rock,https://cdn-images.dzcdn.net/images/cover/05a186e0a859a36f9cd51cdae2158fe1/500x500-000000-80-0-0.jpg,138539979
+147,Karma Police,Radiohead,OK Computer,264,Rock,https://cdn-images.dzcdn.net/images/cover/05a186e0a859a36f9cd51cdae2158fe1/500x500-000000-80-0-0.jpg,138539981
+148,Exit Music (For A Film),Radiohead,OK Computer,267,Rock,https://cdn-images.dzcdn.net/images/cover/05a186e0a859a36f9cd51cdae2158fe1/500x500-000000-80-0-0.jpg,138539977
+149,Jigsaw Falling Into Place,Radiohead,In Rainbows,248,Rock,https://cdn-images.dzcdn.net/images/cover/a175af9b7d329bc678cb4d26fc13d6de/500x500-000000-80-0-0.jpg,138546819
+150,With Or Without You (Remastered 2007),U2,The Joshua Tree,295,Rock,https://cdn-images.dzcdn.net/images/cover/b255afa51b3c1af7872acb56da319c2d/500x500-000000-80-0-0.jpg,912486
+151,I Still Haven't Found What I'm Looking For (Remastered 2007),U2,The Joshua Tree,277,Rock,https://cdn-images.dzcdn.net/images/cover/b255afa51b3c1af7872acb56da319c2d/500x500-000000-80-0-0.jpg,912481
+152,Sunday Bloody Sunday (Remastered 2008),U2,War (Remastered),279,Rock,https://cdn-images.dzcdn.net/images/cover/c66b126bb3afe75c7fedd62f9df4956b/500x500-000000-80-0-0.jpg,1579265
+153,Beautiful Day,U2,All That You Can't Leave Behind,246,Rock,https://cdn-images.dzcdn.net/images/cover/b37725cd9d9771d7674df22fafdcc0a2/500x500-000000-80-0-0.jpg,2162742
+154,One,U2,Achtung Baby (Deluxe Edition),276,Rock,https://cdn-images.dzcdn.net/images/cover/64b797ea83d52f3869593a448c790a4d/500x500-000000-80-0-0.jpg,14343282
+155,New Year's Day (Remastered 2008),U2,War (Remastered),334,Rock,https://cdn-images.dzcdn.net/images/cover/c66b126bb3afe75c7fedd62f9df4956b/500x500-000000-80-0-0.jpg,1579267
+156,Uprising,Muse,The Resistance,304,Rock,https://cdn-images.dzcdn.net/images/cover/79845461299661387ade37f8e34d643c/500x500-000000-80-0-0.jpg,4195713
+157,Starlight,Muse,Black Holes and Revelations,243,Rock,https://cdn-images.dzcdn.net/images/cover/fc457d27a8c0b7fc6f9b56fb94e22a0d/500x500-000000-80-0-0.jpg,3590185
+158,Supermassive Black Hole,Muse,Black Holes and Revelations,212,Rock,https://cdn-images.dzcdn.net/images/cover/fc457d27a8c0b7fc6f9b56fb94e22a0d/500x500-000000-80-0-0.jpg,3590186
+159,Hysteria,Muse,Absolution XX Anniversary,227,Rock,https://cdn-images.dzcdn.net/images/cover/f74cfffd21139f5c536d39e3ef2206ac/500x500-000000-80-0-0.jpg,2538019231
+160,Hush,Muse,The Wow! Signal,235,Rock,https://cdn-images.dzcdn.net/images/cover/15f362eec97e06eacddfb61b404a3fdb/500x500-000000-80-0-0.jpg,3906424881
+161,Time is Running Out,Muse,Time Is Running Out,237,Rock,https://cdn-images.dzcdn.net/images/cover/3a2d055d82de71b1d370d01cf2ca33d9/500x500-000000-80-0-0.jpg,3590214
+162,Knockin' On Heaven's Door,Guns N' Roses,Use Your Illusion II,336,Rock,https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/500x500-000000-80-0-0.jpg,505510232
+163,Sweet Child O' Mine,Guns N' Roses,Appetite For Destruction,355,Rock,https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/500x500-000000-80-0-0.jpg,518457332
+164,November Rain,Guns N' Roses,Use Your Illusion I,537,Rock,https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/500x500-000000-80-0-0.jpg,1169683
+165,Welcome To The Jungle,Guns N' Roses,Appetite For Destruction (Super Deluxe Edition),271,Rock,https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/500x500-000000-80-0-0.jpg,518458092
+166,Don't Cry (Original),Guns N' Roses,Use Your Illusion I,282,Rock,https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/500x500-000000-80-0-0.jpg,1169677
+167,Paradise City,Guns N' Roses,Appetite For Destruction (Super Deluxe Edition),406,Rock,https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/500x500-000000-80-0-0.jpg,518458142
+168,Blue in Green (feat. John Coltrane & Bill Evans),Miles Davis,Jazz Legends: Saxophone,337,Jazz,https://cdn-images.dzcdn.net/images/cover/a022714344ff98ad06897e91f5031f9c/500x500-000000-80-0-0.jpg,613447
+169,Summertime (From 'Porgy & Bess') (master),Miles Davis,The Complete Columbia Studio Recordings,197,Jazz,https://cdn-images.dzcdn.net/images/cover/8d2dcd62bfb1fcbd35995dc82042e7d0/500x500-000000-80-0-0.jpg,585777
+170,"On Green Dolphin Street (feat. John Coltrane, Cannonball Adderley & Bill Evans)",Miles Davis,Kind Of Blue (Legacy Edition),589,Jazz,https://cdn-images.dzcdn.net/images/cover/fb9fbd93db667e24d4f5dee781e83f7d/500x500-000000-80-0-0.jpg,2711793
+171,"So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)",Miles Davis,Kind Of Blue (Legacy Edition),562,Jazz,https://cdn-images.dzcdn.net/images/cover/fb9fbd93db667e24d4f5dee781e83f7d/500x500-000000-80-0-0.jpg,2711778
+172,It Never Entered My Mind,Miles Davis,Workin' With The Miles Davis Quintet,326,Jazz,https://cdn-images.dzcdn.net/images/cover/e7b3745ddbc7086a4857bbbced871bf7/500x500-000000-80-0-0.jpg,1180378
+173,Générique,Miles Davis,Ascenceur Pour L'Echafaud,174,Jazz,https://cdn-images.dzcdn.net/images/cover/3bb43f3ffee4d32125ebb11129c3889a/500x500-000000-80-0-0.jpg,2121082
+174,Central Park West,John Coltrane,Coltrane's Sound,252,Jazz,https://cdn-images.dzcdn.net/images/cover/91148d90786210f00af062186547b34c/500x500-000000-80-0-0.jpg,668490
+175,My One And Only Love,John Coltrane,Coltrane For Lovers,290,Jazz,https://cdn-images.dzcdn.net/images/cover/de65f6027dffb58ef60324b62e922865/500x500-000000-80-0-0.jpg,2237484
+176,"My Favorite Things, Pt. 1 (Single Version)",John Coltrane,My Favorite Things (Deluxe Edition),167,Jazz,https://cdn-images.dzcdn.net/images/cover/35758dd91717697c92e0f4704d53f8c3/500x500-000000-80-0-0.jpg,679548
+177,Naima,John Coltrane,The Classic Albums Collection,265,Jazz,https://cdn-images.dzcdn.net/images/cover/15330abbacfe0dd53af9db6e1c4b000f/500x500-000000-80-0-0.jpg,1653260612
+178,Nature Boy,John Coltrane,Both Directions At Once: The Lost Album (Deluxe Version),203,Jazz,https://cdn-images.dzcdn.net/images/cover/33d36b014858c9c10b208d7ac7b335b7/500x500-000000-80-0-0.jpg,518457952
+179,My Favorite Things (Stereo) (2022 Remaster),John Coltrane,My Favorite Things (2022 Remaster),826,Jazz,https://cdn-images.dzcdn.net/images/cover/2ab93ff6a891d5dbffa53239ce360e10/500x500-000000-80-0-0.jpg,1744121957
+180,Cool Yule,Louis Armstrong,Mark Lamarr's Rhythm & Blues Christmas,176,Jazz,https://cdn-images.dzcdn.net/images/cover/0b0233632f2d724ad80e776a47251d2b/500x500-000000-80-0-0.jpg,1983370
+181,When The Saints Go Marching In,Louis Armstrong,The Decca Singles 1935-1946,163,Jazz,https://cdn-images.dzcdn.net/images/cover/b95fcf549721b654a761d9d46ed754e1/500x500-000000-80-0-0.jpg,1807092517
+182,It Don't Mean a Thing (If It Ain't Got That Swing) (1990 Remaster),Louis Armstrong,The Great Summit - The Master Tapes,238,Jazz,https://cdn-images.dzcdn.net/images/cover/56a27ca23ad1001872e0c16b7eeee189/500x500-000000-80-0-0.jpg,3103379
+183,That Old Feeling,Louis Armstrong,Pops Is Tops: The Verve Studio Albums,161,Jazz,https://cdn-images.dzcdn.net/images/cover/9bc2ef490e7f8440e6eff335b20d8af2/500x500-000000-80-0-0.jpg,483551472
+184,Dream A Little Dream Of Me,Louis Armstrong,"Dreaming, The Nightime Collection",187,Jazz,https://cdn-images.dzcdn.net/images/cover/118e91f09fb57a677b9f02c1d7ababfe/500x500-000000-80-0-0.jpg,10218969
+185,Christmas In New Orleans,Louis Armstrong,Traditional Jazz Christmas,171,Jazz,https://cdn-images.dzcdn.net/images/cover/ddc842b690dfe2a91b1c5d2a3c888153/500x500-000000-80-0-0.jpg,135010108
+186,Frosty The Snowman,Ella Fitzgerald,Christmas,132,Jazz,https://cdn-images.dzcdn.net/images/cover/9719b19fde9eef8e729730fe8c627ed5/500x500-000000-80-0-0.jpg,1628930702
+187,The Christmas Song,Ella Fitzgerald,"Music From: Miracle on 34th Street, Scrooged & A Christmas Story",183,Jazz,https://cdn-images.dzcdn.net/images/cover/de6686828746ccef4c6366f1fd368da7/500x500-000000-80-0-0.jpg,73366131
+188,Summertime,Ella Fitzgerald,Porgy And Bess,300,Jazz,https://cdn-images.dzcdn.net/images/cover/c9eafa8a67063ae39c02997ae7afc168/500x500-000000-80-0-0.jpg,540203402
+189,Jingle Bells,Ella Fitzgerald,"Music From: Miracle on 34th Street, Scrooged & A Christmas Story",143,Jazz,https://cdn-images.dzcdn.net/images/cover/de6686828746ccef4c6366f1fd368da7/500x500-000000-80-0-0.jpg,73366126
+190,I've Got You Under My Skin,Ella Fitzgerald,100 Songs For A Centennial,163,Jazz,https://cdn-images.dzcdn.net/images/cover/f6106bcc4393932cef2fc8db5125ec45/500x500-000000-80-0-0.jpg,350019421
+191,Spring Will Be A Little Late This Year,Ella Fitzgerald,Hello Love,197,Jazz,https://cdn-images.dzcdn.net/images/cover/8cb4bd8d2b2dc6b763c0bd684372453a/500x500-000000-80-0-0.jpg,2306848
+192,I'm a Fool to Want You,Billie Holiday,Lady In Satin: The Centennial Edition,204,Jazz,https://cdn-images.dzcdn.net/images/cover/e6c089d73681abc50ad881b77182fe1b/500x500-000000-80-0-0.jpg,97693846
+193,Blue Moon,Billie Holiday,Solitude,205,Jazz,https://cdn-images.dzcdn.net/images/cover/05ac21bf16716c4b42b962e49f8754ce/500x500-000000-80-0-0.jpg,593695402
+194,Violets for Your Furs (Takes 4 & 5),Billie Holiday,Lady In Satin: The Centennial Edition,255,Jazz,https://cdn-images.dzcdn.net/images/cover/e6c089d73681abc50ad881b77182fe1b/500x500-000000-80-0-0.jpg,97693922
+195,I'll Be Seeing You,Billie Holiday,Billie Holiday,210,Jazz,https://cdn-images.dzcdn.net/images/cover/190baacdc86eac920b65cd9cebb8d0a3/500x500-000000-80-0-0.jpg,593692922
+196,You've Changed,Billie Holiday,Lady In Satin: The Centennial Edition,197,Jazz,https://cdn-images.dzcdn.net/images/cover/e6c089d73681abc50ad881b77182fe1b/500x500-000000-80-0-0.jpg,97693858
+197,Strange Fruit,Billie Holiday,The Complete Billie Holiday On Verve 1945 - 1959,181,Jazz,https://cdn-images.dzcdn.net/images/cover/9d765ad77cad24e25b76cda620f7445b/500x500-000000-80-0-0.jpg,542807362
+198,In A Sentimental Mood,Duke Ellington,Duke Ellington & John Coltrane,255,Jazz,https://cdn-images.dzcdn.net/images/cover/4b9b9e345791d561054e471079dc0f2d/500x500-000000-80-0-0.jpg,911085
+199,My Little Brown Book,Duke Ellington,Duke Ellington & John Coltrane,320,Jazz,https://cdn-images.dzcdn.net/images/cover/4b9b9e345791d561054e471079dc0f2d/500x500-000000-80-0-0.jpg,911089
+200,Something to Live For,Duke Ellington,Years at Columbia 1927 - 1962,164,Jazz,https://cdn-images.dzcdn.net/images/cover/71359458556d3717f0cb6d7ad72d3b40/500x500-000000-80-0-0.jpg,115558094
+201,Take The Coltrane,Duke Ellington,Duke Ellington & John Coltrane,280,Jazz,https://cdn-images.dzcdn.net/images/cover/4b9b9e345791d561054e471079dc0f2d/500x500-000000-80-0-0.jpg,911086
+202,Angelica,Duke Ellington,Duke Ellington & John Coltrane,360,Jazz,https://cdn-images.dzcdn.net/images/cover/4b9b9e345791d561054e471079dc0f2d/500x500-000000-80-0-0.jpg,911091
+203,Fleurette Africaine (African Flower) (2002 Remaster),Duke Ellington,Money Jungle (Expanded Edition / 2002 Remaster),213,Jazz,https://cdn-images.dzcdn.net/images/cover/aacfa0ed3f65fcd30ff90d2e8acc29a9/500x500-000000-80-0-0.jpg,3444109
+204,Alone Together,Chet Baker,Riverside Profiles: Chet Baker,412,Jazz,https://cdn-images.dzcdn.net/images/cover/b48104aae456ba942ebec9e2d20acdb8/500x500-000000-80-0-0.jpg,1160626
+205,Almost Blue,Chet Baker,Chet Baker In Tokyo (The Complete Concert),475,Jazz,https://cdn-images.dzcdn.net/images/cover/becf4bc8dcee8894bf511fef285b3c3d/500x500-000000-80-0-0.jpg,684573392
+206,Autumn Leaves,Chet Baker,Jazz Moods - Cool,422,Jazz,https://cdn-images.dzcdn.net/images/cover/b0e3799e6ce848b5e1a2ea4b9b7f9fca/500x500-000000-80-0-0.jpg,559543
+207,I Fall In Love Too Easily,Chet Baker,Chet Baker Sings,198,Jazz,https://cdn-images.dzcdn.net/images/cover/07de93dbace542b8ae25c79b0fe001e2/500x500-000000-80-0-0.jpg,3363462
+208,There Will Never Be Another You (Vocal Version),Chet Baker,Let's Get Lost: The Best Of Chet Baker Sings,180,Jazz,https://cdn-images.dzcdn.net/images/cover/63f24d377c90dc7fadaf8f5868b650fd/500x500-000000-80-0-0.jpg,3147912
+209,But Not For Me (Vocal Version),Chet Baker,Let's Get Lost: The Best Of Chet Baker Sings,183,Jazz,https://cdn-images.dzcdn.net/images/cover/63f24d377c90dc7fadaf8f5868b650fd/500x500-000000-80-0-0.jpg,3147909
+210,Feeling Good,Nina Simone,Feeling Good: The Very Best Of Nina Simone,174,Jazz,https://cdn-images.dzcdn.net/images/cover/03ff2061c4aa5cfd402c7c01bd06a48a/500x500-000000-80-0-0.jpg,709830092
+211,I Put A Spell On You,Nina Simone,I Put A Spell On You,154,Jazz,https://cdn-images.dzcdn.net/images/cover/500185991bdc8910511f9381d0731f0a/500x500-000000-80-0-0.jpg,593690882
+212,Sinnerman,Nina Simone,Feeling Good: The Very Best Of Nina Simone,619,Jazz,https://cdn-images.dzcdn.net/images/cover/03ff2061c4aa5cfd402c7c01bd06a48a/500x500-000000-80-0-0.jpg,709830252
+213,Mr. Bojangles,Nina Simone,The Greatest Hits,298,Jazz,https://cdn-images.dzcdn.net/images/cover/0c5f23a0a5a36f52028ca6afa85e0de4/500x500-000000-80-0-0.jpg,632023
+214,Chilly Winds Don't Blow,Nina Simone,Pastel Blues,241,Jazz,https://cdn-images.dzcdn.net/images/cover/61090513a8b756be9d25bd2d1bbab432/500x500-000000-80-0-0.jpg,598083852
+215,Don't Let Me Be Misunderstood,Nina Simone,Don't Let Me Be Misunderstood,165,Jazz,https://cdn-images.dzcdn.net/images/cover/f92d8a605f344fe5af445aa2ca6253c1/500x500-000000-80-0-0.jpg,549288242
+216,What Are You Doing The Rest Of Your Life?,Bill Evans,From Left To Right (Expanded Edition),245,Jazz,https://cdn-images.dzcdn.net/images/cover/e34dbe7e33ab40512d76c6318fd0f819/500x500-000000-80-0-0.jpg,879791302
+217,You Must Believe In Spring,Bill Evans,Best Of Bill Evans 1977-1980,344,Jazz,https://cdn-images.dzcdn.net/images/cover/8da29c7ed092478452ec08759cf37188/500x500-000000-80-0-0.jpg,1444366372
+218,Santa Claus Is Coming To Town,Bill Evans,Ultimate Jazz Christmas,265,Jazz,https://cdn-images.dzcdn.net/images/cover/42d23b85c183b5dd3de393f75b525b40/500x500-000000-80-0-0.jpg,1171033
+219,My Foolish Heart,Bill Evans,Waltz For Debby (Original Jazz Classics Remaster 2010),297,Jazz,https://cdn-images.dzcdn.net/images/cover/7cd6d98ec20d410759e3209ff5067f17/500x500-000000-80-0-0.jpg,7146251
+220,Skating In Central Park,Bill Evans,Undercurrent,317,Jazz,https://cdn-images.dzcdn.net/images/cover/e95a5290e16691d7390e61677d373abb/500x500-000000-80-0-0.jpg,3099606
+221,I'm Getting Sentimental Over You,Bill Evans,A Simple Matter Of Conviction,251,Jazz,https://cdn-images.dzcdn.net/images/cover/b0b97096890a37399cac62813d0d15a9/500x500-000000-80-0-0.jpg,117304046
+222,Take Five,Dave Brubeck,Dave Brubeck's Greatest Hits,324,Jazz,https://cdn-images.dzcdn.net/images/cover/858c3cd5f5829a7f7328b6516b3ef7a5/500x500-000000-80-0-0.jpg,1031007
+223,"When You Wish Upon A Star (From Walt Disney's ""Pinocchio"") (Instrumental)",Dave Brubeck,This Is Jazz #3,289,Jazz,https://cdn-images.dzcdn.net/images/cover/a5d4b8199db1d7fc6a0ba5a801f178d4/500x500-000000-80-0-0.jpg,2466532
+224,Blue Rondo à la Turk (Album Version),Dave Brubeck,Dave Brubeck's Greatest Hits,404,Jazz,https://cdn-images.dzcdn.net/images/cover/858c3cd5f5829a7f7328b6516b3ef7a5/500x500-000000-80-0-0.jpg,1034849
+225,Pennies From Heaven (Instrumental),Dave Brubeck,This Is Jazz #3,373,Jazz,https://cdn-images.dzcdn.net/images/cover/a5d4b8199db1d7fc6a0ba5a801f178d4/500x500-000000-80-0-0.jpg,2464802
+226,Besame Mucho (Album Version),Dave Brubeck,Bravo! Brubeck!,353,Jazz,https://cdn-images.dzcdn.net/images/cover/f0986767c77f787fad7774c79d79e23c/500x500-000000-80-0-0.jpg,622626
+227,40 Days,Dave Brubeck,Original Album Classics (Time),278,Jazz,https://cdn-images.dzcdn.net/images/cover/89ca1f844e530e23dd35c3983835ed9b/500x500-000000-80-0-0.jpg,7034863
+228,Dinah (Take 1) (Album Version),Thelonious Monk,Solo Monk (Expanded Edition),142,Jazz,https://cdn-images.dzcdn.net/images/cover/a5611ae1332c0b624915d2fa982387cc/500x500-000000-80-0-0.jpg,2556443
+229,Bye-Ya,Thelonious Monk,Mønk,581,Jazz,https://cdn-images.dzcdn.net/images/cover/a9063a8fc67c1f6ffacf36f8158a41cf/500x500-000000-80-0-0.jpg,2449970045
+230,Dinah (Take 2) (Album Version),Thelonious Monk,Solo Monk (Expanded Edition),149,Jazz,https://cdn-images.dzcdn.net/images/cover/a5611ae1332c0b624915d2fa982387cc/500x500-000000-80-0-0.jpg,2556417
+231,Caravan,Thelonious Monk,Plays Duke Ellington,355,Jazz,https://cdn-images.dzcdn.net/images/cover/f00c8ffbdb658daa0e4d89f25bbe8ff8/500x500-000000-80-0-0.jpg,528790771
+232,Body and Soul,Thelonious Monk,Monk's Dream,269,Jazz,https://cdn-images.dzcdn.net/images/cover/20361881b7e6066769715fa7dc3c78fb/500x500-000000-80-0-0.jpg,70617447
+233,Trust In Me,Thelonious Monk,In Orbit (Reissue),271,Jazz,https://cdn-images.dzcdn.net/images/cover/a7069c34e40a2b01faebcad460486095/500x500-000000-80-0-0.jpg,952228
+234,Boogie Stop Shuffle,Charles Mingus,Mingus Ah Um,221,Jazz,https://cdn-images.dzcdn.net/images/cover/82adc1b128b7cc37198e48dc628fe436/500x500-000000-80-0-0.jpg,66863676
+235,Theme For Lester Young,Charles Mingus,Charles Mingus' Finest Hour,349,Jazz,https://cdn-images.dzcdn.net/images/cover/b39dc481ac1fe17b482e4bf9dd02ade6/500x500-000000-80-0-0.jpg,2232911
+236,Track A- Solo Dancer,Charles Mingus,The Black Saint And The Sinner Lady,398,Jazz,https://cdn-images.dzcdn.net/images/cover/e949fad1ad63e16289d15be27f05278e/500x500-000000-80-0-0.jpg,15451338
+237,Goodbye Pork Pie Hat (Remastered),Charles Mingus,Mingus Ah Um (Remastered),292,Jazz,https://cdn-images.dzcdn.net/images/cover/c387895e925df877d91230db0184bd07/500x500-000000-80-0-0.jpg,836323282
+238,Fables of Faubus,Charles Mingus,Mingus Ah Um,493,Jazz,https://cdn-images.dzcdn.net/images/cover/e5e45ea5c46f139b45d51ea3b155014f/500x500-000000-80-0-0.jpg,831081
+239,Self-Portrait In Three Colours,Charles Mingus,Mingus Ah Um,185,Jazz,https://cdn-images.dzcdn.net/images/cover/82adc1b128b7cc37198e48dc628fe436/500x500-000000-80-0-0.jpg,66863677
+240,Cantaloupe Island (Remastered 1999/Rudy Van Gelder Edition),Herbie Hancock,Empyrean Isles (Expanded Edition),330,Jazz,https://cdn-images.dzcdn.net/images/cover/c01af6d8d58f3721a6cfd4be42e18f1f/500x500-000000-80-0-0.jpg,3104591
+241,Solitude,Herbie Hancock,River: The Joni Letters,342,Jazz,https://cdn-images.dzcdn.net/images/cover/0c682e5fdc2858b2cddcd65cb2f97a8d/500x500-000000-80-0-0.jpg,1100916
+242,Watermelon Man,Herbie Hancock,Head Hunters,389,Jazz,https://cdn-images.dzcdn.net/images/cover/08a552af7a8c574a73fdaec9d9f8d4f6/500x500-000000-80-0-0.jpg,1012605
+243,Rockit,Herbie Hancock,Future Shock,324,Jazz,https://cdn-images.dzcdn.net/images/cover/633145348ce715f008e5f9c66e84245c/500x500-000000-80-0-0.jpg,623838
+244,Thieves In The Temple,Herbie Hancock,The New Standard,450,Jazz,https://cdn-images.dzcdn.net/images/cover/210522aefaec8202ddda110bb6e74b0c/500x500-000000-80-0-0.jpg,1175750
+245,Maiden Voyage (Remastered 1999/Rudy Van Gelder Edition),Herbie Hancock,Maiden Voyage (Remastered 1999/Rudy Van Gelder Edition),473,Jazz,https://cdn-images.dzcdn.net/images/cover/2c9afaaeb1914879c9ca57cf2215ce05/500x500-000000-80-0-0.jpg,3105348
+246,Christmas Don't Be Late,Norah Jones,I Dream Of Christmas (Deluxe),160,Jazz,https://cdn-images.dzcdn.net/images/cover/4585d1ca21bcc88f72ea6b1f0e31648c/500x500-000000-80-0-0.jpg,1937760227
+247,Sunrise,Norah Jones,Feels Like Home,201,Jazz,https://cdn-images.dzcdn.net/images/cover/3f4369a4ed59c793bf65ac4977412556/500x500-000000-80-0-0.jpg,3130150
+248,Christmas Time Is Here,Norah Jones,I Dream Of Christmas (Deluxe),225,Jazz,https://cdn-images.dzcdn.net/images/cover/4585d1ca21bcc88f72ea6b1f0e31648c/500x500-000000-80-0-0.jpg,1937760327
+249,Don't Know Why,Norah Jones,Don't Know Why,184,Jazz,https://cdn-images.dzcdn.net/images/cover/d4cb6f8663af84d1db08a41a019065a0/500x500-000000-80-0-0.jpg,3155839
+250,Have Yourself a Merry Little Christmas,Norah Jones,I Dream Of Christmas (Deluxe),256,Jazz,https://cdn-images.dzcdn.net/images/cover/4585d1ca21bcc88f72ea6b1f0e31648c/500x500-000000-80-0-0.jpg,1937760397
+251,NINJA (feat. GIMS),ElGrandeToto,SALGOAT (Vol. 2 - Extension),187,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8bdeb6f7d55d31259912c6d01a4cf800/500x500-000000-80-0-0.jpg,4093549491
+252,Mghayer,ElGrandeToto,Mghayer,212,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/30353973efcbc81247cfc5d6fc747e74/500x500-000000-80-0-0.jpg,1198986932
+253,BLUE LOVE,ElGrandeToto,27,187,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/c8fc817b23cd0428cf94c6593076d786/500x500-000000-80-0-0.jpg,2574041082
+254,DIPLOMATICO,ElGrandeToto,DIPLOMATICO,197,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/925cac7f447ba8bd596133945ffdfb91/500x500-000000-80-0-0.jpg,3048394151
+255,DELLALI (feat. Hamza),ElGrandeToto,27,182,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/c8fc817b23cd0428cf94c6593076d786/500x500-000000-80-0-0.jpg,2522418481
+256,BOUHALI,ElGrandeToto,SALGOAT,173,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/7f86fd5e12c98959ecd7ab7c6d3bc9ef/500x500-000000-80-0-0.jpg,3114996021
+257,God's Plan,Drake,Scorpion,198,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/b69d3bcbd130ad4cc9259de543889e30/500x500-000000-80-0-0.jpg,533609232
+258,One Dance,Drake,Views,174,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/56bdb7a86a27fadb96332c0c8f1b8e81/500x500-000000-80-0-0.jpg,124603270
+259,Janice STFU,Drake,ICEMAN,237,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/cccf5e9af10b6aae96f5cdd5a27c2aff/500x500-000000-80-0-0.jpg,4022917771
+260,Hotline Bling,Drake,Views,267,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/56bdb7a86a27fadb96332c0c8f1b8e81/500x500-000000-80-0-0.jpg,124603286
+261,Passionfruit,Drake,More Life,299,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8f0187ad83cdd1f47f1c55420f9df227/500x500-000000-80-0-0.jpg,144572210
+262,"Hold On, We're Going Home (Album Version)",Drake,Nothing Was The Same (Deluxe),227,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/64ec37a4cf512c7810c40ba0d318ff1e/500x500-000000-80-0-0.jpg,70697364
+263,"All The Stars (From ""Black Panther: The Album"")",Kendrick Lamar,All The Stars,235,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/df5c13b1fc432ae674c700a0b0e47fcf/500x500-000000-80-0-0.jpg,446082632
+264,Not Like Us,Kendrick Lamar,Not Like Us,274,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/84345d29bc2ed8e713112425f8417e97/500x500-000000-80-0-0.jpg,2783963122
+265,Swimming Pools (Drank),Kendrick Lamar,Swimming Pools (Drank),248,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/4620d1f18a1e403b560efbf38a837c83/500x500-000000-80-0-0.jpg,52735971
+266,Money Trees,Kendrick Lamar,"good kid, m.A.A.d city (Deluxe)",387,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/b5be27644d505bad7bdb516fe4165475/500x500-000000-80-0-0.jpg,67929157
+267,HUMBLE.,Kendrick Lamar,DAMN.,177,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/7ce6b8452fae425557067db6e6a1cad5/500x500-000000-80-0-0.jpg,350171311
+268,PRIDE.,Kendrick Lamar,DAMN.,275,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/7ce6b8452fae425557067db6e6a1cad5/500x500-000000-80-0-0.jpg,350171301
+269,Lose Yourself,Eminem,Curtain Call: The Hits,326,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/e2b36a9fda865cb2e9ed1476b6291a7d/500x500-000000-80-0-0.jpg,1109731
+270,Without Me,Eminem,The Eminem Show,290,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/ec3c8ed67427064c70f67e5815b74cef/500x500-000000-80-0-0.jpg,916424
+271,Mockingbird,Eminem,Curtain Call: The Hits,251,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/e2b36a9fda865cb2e9ed1476b6291a7d/500x500-000000-80-0-0.jpg,1109739
+272,Love The Way You Lie,Eminem,Recovery,263,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/be682506145061814eddee648edb7c59/500x500-000000-80-0-0.jpg,6461440
+273,The Monster,Eminem,The Marshall Mathers LP2 (Deluxe),250,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/b6938db3addc3ccd9575d6d12220e466/500x500-000000-80-0-0.jpg,72160317
+274,The Real Slim Shady,Eminem,Curtain Call: The Hits,284,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/e2b36a9fda865cb2e9ed1476b6291a7d/500x500-000000-80-0-0.jpg,1109737
+275,Burn This Shit Down (from GTAVI: The Album),Travis Scott,Burn This Shit Down (from GTAVI: The Album),260,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/d6270d1cdc67049dc7aa44980803fefc/500x500-000000-80-0-0.jpg,4429694021
+276,goosebumps,Travis Scott,Birds In The Trap Sing McKnight,243,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/a2f66f08468fb9897019e82ffb7a5fcb/500x500-000000-80-0-0.jpg,132201196
+277,FE!N (feat. Playboi Carti),Travis Scott,UTOPIA,191,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/6d7164fecb39ddee0cb15952e750d907/500x500-000000-80-0-0.jpg,2386586085
+278,SICKO MODE,Travis Scott,ASTROWORLD,312,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/0b08015216f975dc7fb5be3d5dcc4d88/500x500-000000-80-0-0.jpg,536421002
+279,RHYNO,Travis Scott,Grand Theft Auto VI: The Album,180,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/500x500-000000-80-0-0.jpg,4343840812
+280,HIGHEST IN THE ROOM,Travis Scott,HIGHEST IN THE ROOM,175,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/5fa05e7d74819963577a92a8c6ad4979/500x500-000000-80-0-0.jpg,767583072
+281,Flashing Lights,Kanye West,Graduation,237,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/500x500-000000-80-0-0.jpg,630827302
+282,Runaway,Kanye West,My Beautiful Dark Twisted Fantasy,548,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/500x500-000000-80-0-0.jpg,7667065
+283,Stronger,Kanye West,Graduation,312,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/500x500-000000-80-0-0.jpg,630827242
+284,Can't Tell Me Nothing,Kanye West,Graduation,274,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/500x500-000000-80-0-0.jpg,630827272
+285,Gold Digger,Kanye West,Late Registration,208,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/7cbfc94084895e59b5a313a98ab1bd9a/500x500-000000-80-0-0.jpg,1184309
+286,All Of The Lights,Kanye West,My Beautiful Dark Twisted Fantasy,300,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/500x500-000000-80-0-0.jpg,7667061
+287,Empire State Of Mind,JAY Z,The Blueprint 3,277,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/e0edb930ad843bb002c04956a81ce7de/500x500-000000-80-0-0.jpg,90533119
+288,03' Bonnie & Clyde,JAY Z,Blueprint 2.1,205,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/67172da6c3b7e81c67a0cefac460f1af/500x500-000000-80-0-0.jpg,1098059
+289,Numb / Encore,JAY Z,Collision Course,205,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/7245b8fe756d39f20a53020163168dbe/500x500-000000-80-0-0.jpg,676954
+290,Ni**as in Paris,JAY Z,Once Upon a Time in 2011,219,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/89f4347a47338cecb4ebd849d4d3ce9c/500x500-000000-80-0-0.jpg,589730632
+291,Run This Town,JAY Z,The Blueprint 3,268,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/e0edb930ad843bb002c04956a81ce7de/500x500-000000-80-0-0.jpg,90533115
+292,Hard Knock Life (Ghetto Anthem),JAY Z,Vol.2... Hard Knock Life,238,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/a91ee0f0bf443234f141ff9c9ae148dd/500x500-000000-80-0-0.jpg,377242021
+293,California Love (Original Version),2Pac,Greatest Hits,286,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/924830874f01bb19bfa6153f0e428e15/500x500-000000-80-0-0.jpg,87960517
+294,Changes,2Pac,The Best of 2Pac,269,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/49856d92a31e284c7fe34b7971dba0b0/500x500-000000-80-0-0.jpg,910693
+295,Hit 'Em Up (Single Version),2Pac,Greatest Hits,312,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/7a0d1efa5902af92d7f33abc1a8a487e/500x500-000000-80-0-0.jpg,1761388347
+296,Do For Love,2Pac,R U Still Down? [Remember Me],280,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/c8013b36806e62f1f66decfac4db1f71/500x500-000000-80-0-0.jpg,12901222
+297,Ambitionz Az A Ridah,2Pac,All Eyez On Me,278,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/7856515f9e28265943f125fad02f63b1/500x500-000000-80-0-0.jpg,1510293612
+298,Dear Mama,2Pac,Me Against The World,280,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/cc46ce618d538896071b62abd104cae9/500x500-000000-80-0-0.jpg,12901264
+299,"Young, Wild & Free (feat. Bruno Mars)",Snoop Dogg,"Young, Wild & Free (feat. Bruno Mars)",207,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/d95c327716515b074ccc424355530cb1/500x500-000000-80-0-0.jpg,14495441
+300,STRANGER THAN HEAVEN,Snoop Dogg,STRANGER THAN HEAVEN,231,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/5c322883b6de4fa119b25450cbd7057a/500x500-000000-80-0-0.jpg,4463292732
+301,Sweat (Snoop Dogg vs David Guetta Remix),Snoop Dogg,Sweat (Snoop Dogg vs David Guetta Remix),196,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/f81151ad27acdf3d3139e9c3dbf875ff/500x500-000000-80-0-0.jpg,10162588
+302,Beautiful,Snoop Dogg,Paid Tha Cost To Be Da Bo$$,298,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/eea35658898e296aa8b5d817827e6aaf/500x500-000000-80-0-0.jpg,139103331
+303,Who Am I (What’s My Name)?,Snoop Dogg,Doggystyle,246,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/513525f8796e03f191e5496cdf39b192/500x500-000000-80-0-0.jpg,2182691897
+304,I Wanna Fuck You,Snoop Dogg,Tha Blue Carpet Treatment,179,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/15418874bed9008240c23f986c3970c9/500x500-000000-80-0-0.jpg,1573566
+305,In Da Club,50 Cent,Get Rich Or Die Tryin',193,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8f4dd4d8abf85ceda96b6b4adf217590/500x500-000000-80-0-0.jpg,1141668
+306,P.I.M.P.,50 Cent,Get Rich Or Die Tryin',249,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8f4dd4d8abf85ceda96b6b4adf217590/500x500-000000-80-0-0.jpg,1141674
+307,Many Men (Wish Death),50 Cent,Get Rich Or Die Tryin',256,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8f4dd4d8abf85ceda96b6b4adf217590/500x500-000000-80-0-0.jpg,1141667
+308,Ayo Technology,50 Cent,Best Of 50 Cent,246,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/58ec83e8f74b55096f2115523eb9e7df/500x500-000000-80-0-0.jpg,145429556
+309,Candy Shop,50 Cent,The Massacre,208,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/8550ab66b25e9ccfbe3cad3cdb7d8284/500x500-000000-80-0-0.jpg,60722933
+310,Just A Lil Bit,50 Cent,Best Of 50 Cent,237,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/58ec83e8f74b55096f2115523eb9e7df/500x500-000000-80-0-0.jpg,145429546
+311,Dolce Camara,Booba,AD VITAM ÆTERNAM,178,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/f51488d6f9e51886f658db1bb6ca4c00/500x500-000000-80-0-0.jpg,2656132372
+312,Scarface,Booba,Autopsie 0,254,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/fc6b9ffb6d86733a81d3ce841bbfaca2/500x500-000000-80-0-0.jpg,143859856
+313,Ridin',Booba,Trône,211,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/c35627fb50640d971702930cf469f594/500x500-000000-80-0-0.jpg,434591642
+314,Kalash,Booba,Futur,229,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/b049cac43419981a0468ffd37cbe2aca/500x500-000000-80-0-0.jpg,62508659
+315,92i veyron,Booba,Nero nemesis,217,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/3ea4e7a79cb3b6b7cd6cc8b1419bc78a/500x500-000000-80-0-0.jpg,114438276
+316,Destinée,Booba,Temps mort,312,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/6155066c2ef574b4b3f49feb671d3cc8/500x500-000000-80-0-0.jpg,558787882
+317,Menace,PNL,Deux frères,188,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/6e14fef7ed2c5684a36badd00b693036/500x500-000000-80-0-0.jpg,783257042
+318,La misère est si belle,PNL,Deux frères,304,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/6e14fef7ed2c5684a36badd00b693036/500x500-000000-80-0-0.jpg,783257072
+319,Hasta la vista,PNL,Deux frères,216,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/6e14fef7ed2c5684a36badd00b693036/500x500-000000-80-0-0.jpg,783257002
+320,J’comprends pas,PNL,Que la famille,283,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/5e78b468cd3f76c74f29262ec450b472/500x500-000000-80-0-0.jpg,95466596
+321,Bené,PNL,Dans la légende,190,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/3722b6f876813ecf4bdf75443bf02da1/500x500-000000-80-0-0.jpg,132123626
+322,Deux frères,PNL,Deux frères,247,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/6e14fef7ed2c5684a36badd00b693036/500x500-000000-80-0-0.jpg,783256992
+323,La vie qu'on mène,Ninho,Destin,193,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/ac0ec199892ba83b2f8969a592530a79/500x500-000000-80-0-0.jpg,652380172
+324,Lettre à une femme,Ninho,M.I.L.S 3,157,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/b351f0e935c9c3901f8d893b92ab952a/500x500-000000-80-0-0.jpg,898651802
+325,LES DIAMANTS DE BOKASSA,Ninho,M.I.L.S 4,152,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/f9cc9ebf4512262e027f47fb1d965086/500x500-000000-80-0-0.jpg,3757199932
+326,Vrais,Ninho,M.I.L.S 2.0,183,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/1e8f03c4e6d13997881165f8def03edc/500x500-000000-80-0-0.jpg,479801762
+327,Zipette,Ninho,M.I.L.S 3,211,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/b351f0e935c9c3901f8d893b92ab952a/500x500-000000-80-0-0.jpg,898651712
+328,Dis-moi que tu m'aimes,Ninho,M.I.L.S,198,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/9bd60630a8171f927e16bfe873f19162/500x500-000000-80-0-0.jpg,132929042
+329,On verra,Nekfeu,Feu,211,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/beb388822ee34e78a0e30c0436c6a299/500x500-000000-80-0-0.jpg,101764813
+330,Galatée,Nekfeu,Cyborg,234,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/bac0ea75cfad929e85de82ee823cd638/500x500-000000-80-0-0.jpg,137260126
+331,Egérie,Nekfeu,Feu,210,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/beb388822ee34e78a0e30c0436c6a299/500x500-000000-80-0-0.jpg,101764803
+332,Elle pleut,Nekfeu,Les étoiles vagabondes : expansion,286,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/853d2682fcb082898db6e114baea0309/500x500-000000-80-0-0.jpg,698747292
+333,Dans l'univers,Nekfeu,Les étoiles vagabondes : expansion,244,Hip-Hop,https://cdn-images.dzcdn.net/images/cover/853d2682fcb082898db6e114baea0309/500x500-000000-80-0-0.jpg,698747302
+334,Sonate Au Clair De Lune,Ludwig van Beethoven,Sonate Au Clair De Lune - Single,447,Classical,https://cdn-images.dzcdn.net/images/cover/8f564f5e37d5b013c52c9fc541180ef7/500x500-000000-80-0-0.jpg,21504711
+335,Moonlight Sonata,Ludwig van Beethoven,Moonlight Sonata,331,Classical,https://cdn-images.dzcdn.net/images/cover/a5581fca84c28ea419efc8b6cb788172/500x500-000000-80-0-0.jpg,923175682
+336,Für Elise,Ludwig van Beethoven,Classical Best Of,173,Classical,https://cdn-images.dzcdn.net/images/cover/f7b774a90778e1e7915dd012cda5d7e0/500x500-000000-80-0-0.jpg,4538913
+337,Symphony No. 5 In C Minor Op. 67 Part 1,Ludwig van Beethoven,Classical Best Of,485,Classical,https://cdn-images.dzcdn.net/images/cover/f7b774a90778e1e7915dd012cda5d7e0/500x500-000000-80-0-0.jpg,4538914
+338,Ode to Joy,Ludwig van Beethoven,Classical Best Of,656,Classical,https://cdn-images.dzcdn.net/images/cover/5d5151e7c0a7041c1b77a1462e1d2674/500x500-000000-80-0-0.jpg,4339395
+339,"Sonata for Piano No.14 in C sharp minor, 'Moonlight', Op.27/2 - Presto Agitato",Ludwig van Beethoven,Classical Best Of,425,Classical,https://cdn-images.dzcdn.net/images/cover/f7b774a90778e1e7915dd012cda5d7e0/500x500-000000-80-0-0.jpg,4538936
+340,Requiem Mass in D Minor K. 626 VII. Lacrimosa,Wolfgang Amadeus Mozart,Mozart (Gold Classics),188,Classical,https://cdn-images.dzcdn.net/images/cover/d99c1ceb066d8a2982aa2c909d83b523/500x500-000000-80-0-0.jpg,140783673
+341,Petite musique de nuit,Wolfgang Amadeus Mozart,Les meilleurs moments de la pub (Best of Tv commercial & Tv ad music),360,Classical,https://cdn-images.dzcdn.net/images/cover/f92296c77f1e5456e4b74d4828ce91e3/500x500-000000-80-0-0.jpg,295520
+342,Symphony No. 40 in G Minor K. 550 I. Molto allegro,Wolfgang Amadeus Mozart,Mozart (Gold Classics),451,Classical,https://cdn-images.dzcdn.net/images/cover/d99c1ceb066d8a2982aa2c909d83b523/500x500-000000-80-0-0.jpg,140783653
+343,"Türkischer Marsch , Rondo Alla Turca (feat. Roger Roman)",Wolfgang Amadeus Mozart,"Türkischer Marsch , Rondo Alla Turca (feat. Roger Roman) - Single",208,Classical,https://cdn-images.dzcdn.net/images/cover/b7480e9c8d4136163265715c90b18b35/500x500-000000-80-0-0.jpg,25502411
+344,"Sonata No. 16 C major (Sonata facile) , KV 545 (1788) 1 allegro",Wolfgang Amadeus Mozart,"Mozart Lullabies, Nursery Rhymes Songs, Twinkle Twinkle Little Star and Other Classical Music Favourites. Mozart for Baby",296,Classical,https://cdn-images.dzcdn.net/images/cover/655f36ae68d9f3f68bd2308318741a83/500x500-000000-80-0-0.jpg,9881371
+345,"Air, Orchestral Suite No. 3 in D Major, Bwv 1068. Great for Baby's Brain, Mozart Effect, Stress Reduction and Pure Enjoyment.",Johann Sebastian Bach,"Air, Orchestral Suite No. 3 in D Major, Bwv 1068. Great for Baby's Brain, Mozart Effect, Stress Reduction and Pure Enjoyment.",178,Classical,https://cdn-images.dzcdn.net/images/cover/ca3f5c420b0c266cf5574a2114559241/500x500-000000-80-0-0.jpg,67128489
+346,Toccata und Fuge D-Moll BWV 565,Johann Sebastian Bach,Classic Reference,179,Classical,https://cdn-images.dzcdn.net/images/cover/04c686b5f92d8d53aa9aecdcc6929e49/500x500-000000-80-0-0.jpg,2871579
+347,Prelude No.1 in C Major,Johann Sebastian Bach,Best of Bach,162,Classical,https://cdn-images.dzcdn.net/images/cover/2cbcb7d35b4334dedc467b7da575b70c/500x500-000000-80-0-0.jpg,1009492072
+348,"Suite No. 1 in G Major, BWV 1007: I. Prelude",Johann Sebastian Bach,Bach: Suites for Arpegina BWV 1007-1009,169,Classical,https://cdn-images.dzcdn.net/images/cover/e2338d685b7ee2aee66f332d960ad517/500x500-000000-80-0-0.jpg,1900201767
+349,"Adagio, from Concerto No.3 in D minor, BWV 974",Johann Sebastian Bach,Jimmy: James Rhodes Live in Brighton,278,Classical,https://cdn-images.dzcdn.net/images/cover/7ba84345fd650e5f1973c52934e7b422/500x500-000000-80-0-0.jpg,17743736
+350,Nocturne Op.9 - No.2,Frédéric Chopin,Chopin - The Essential Collection,138,Classical,https://cdn-images.dzcdn.net/images/cover/3c178cfc3b4f03ba659636ab6eb4e805/500x500-000000-80-0-0.jpg,79034866
+351,Fantaisie-Impromptu in C Sharp Minor - Op. 6,Frédéric Chopin,Classical Piano: Chopin,335,Classical,https://cdn-images.dzcdn.net/images/cover/b6da72119ee668ebbd2e834ea18425d8/500x500-000000-80-0-0.jpg,74783825
+352,Waltz No. 7 in C Sharp Minor - Op. 64,Frédéric Chopin,Classical Piano: Chopin,218,Classical,https://cdn-images.dzcdn.net/images/cover/b6da72119ee668ebbd2e834ea18425d8/500x500-000000-80-0-0.jpg,74783830
+353,Raindrop Prélude,Frédéric Chopin,Chopin - The Essential Collection,298,Classical,https://cdn-images.dzcdn.net/images/cover/3c178cfc3b4f03ba659636ab6eb4e805/500x500-000000-80-0-0.jpg,79034867
+354,Clair De Lune - Suite Bergamasque,Claude Debussy,Claude Debussy - The Essential Collection,265,Classical,https://cdn-images.dzcdn.net/images/cover/0af303588e98bd75325b52a7b0ab908d/500x500-000000-80-0-0.jpg,75123189
+355,Arabesque,Claude Debussy,Classical Piano Chillout 2,222,Classical,https://cdn-images.dzcdn.net/images/cover/2ad556cb629d01a98a7e4bf2576d5834/500x500-000000-80-0-0.jpg,74783760
+356,Reverie,Claude Debussy,Claude Debussy - The Essential Collection,262,Classical,https://cdn-images.dzcdn.net/images/cover/0af303588e98bd75325b52a7b0ab908d/500x500-000000-80-0-0.jpg,75123183
+357,Clair De Lune,Claude Debussy,Clair De Lune: Piano Music,126,Classical,https://cdn-images.dzcdn.net/images/cover/d441fa0d01cc697cbb76921c7319d367/500x500-000000-80-0-0.jpg,23025191
+358,L'hiver,Antonio Vivaldi,Les Quatre Saisons,548,Classical,https://cdn-images.dzcdn.net/images/cover/47481fac0dfae752f28edd196399754a/500x500-000000-80-0-0.jpg,931207402
+359,Été,Antonio Vivaldi,Les Quatre Saisons,629,Classical,https://cdn-images.dzcdn.net/images/cover/47481fac0dfae752f28edd196399754a/500x500-000000-80-0-0.jpg,931207382
+360,"The Four Seasons. Winter. I. Allegro Non Molto. Great for Baby's Brain, Mozart Effect, Stress Reduction and Pure Enjoyment.",Antonio Vivaldi,"The Four Seasons. Winter. I. Allegro Non Molto. Great for Baby's Brain, Mozart Effect, Stress Reduction and Pure Enjoyment.",195,Classical,https://cdn-images.dzcdn.net/images/cover/0abe85cf1022666c2062b0540f616246/500x500-000000-80-0-0.jpg,71119094
+361,L'automne,Antonio Vivaldi,Les Quatre Saisons,733,Classical,https://cdn-images.dzcdn.net/images/cover/47481fac0dfae752f28edd196399754a/500x500-000000-80-0-0.jpg,931207392
+362,Winter,Antonio Vivaldi,Essential Pieces,557,Classical,https://cdn-images.dzcdn.net/images/cover/c765d565eba187b006551ce8f9e71384/500x500-000000-80-0-0.jpg,970477482
+363,"The Four Seasons, Violin Concerto No. 2 in G Minor, RV 315 ""L'estate"": III. Presto, tempo impetuoso d'estate",Antonio Vivaldi,Les 4 saisons,182,Classical,https://cdn-images.dzcdn.net/images/cover/73c24e5f636f2a7dbf666b2ad9328aa0/500x500-000000-80-0-0.jpg,122281482
+364,Gymnopédie No. 1,Erik Satie,Gymnopédies,237,Classical,https://cdn-images.dzcdn.net/images/cover/29e7eed1c4a83283ca354f6541fd56f6/500x500-000000-80-0-0.jpg,75009998
+365,Gnossienne No.1,Erik Satie,Erik Satie - The Essential Collection,280,Classical,https://cdn-images.dzcdn.net/images/cover/edae1c702467a85ade59e6253747023a/500x500-000000-80-0-0.jpg,76071519
+366,Gymnopédie No. 3,Erik Satie,Gymnopédies,178,Classical,https://cdn-images.dzcdn.net/images/cover/29e7eed1c4a83283ca354f6541fd56f6/500x500-000000-80-0-0.jpg,75010000
+367,Gymnopédie No. 2,Erik Satie,Gymnopédies,185,Classical,https://cdn-images.dzcdn.net/images/cover/29e7eed1c4a83283ca354f6541fd56f6/500x500-000000-80-0-0.jpg,75009999
+368,Gnossienne N°1 (Buddha-Bar Remix),Erik Satie,Buddha Bar - Best Of,194,Classical,https://cdn-images.dzcdn.net/images/cover/74314581846f0a6cab3dff4de48d3656/500x500-000000-80-0-0.jpg,72305846
+369,Je te veux,Erik Satie,Erik Satie Piano Works,286,Classical,https://cdn-images.dzcdn.net/images/cover/f20c9183f9b66e1799f70bf0b6aa9fe5/500x500-000000-80-0-0.jpg,136920724
+370,Love Dream (No 3),Franz Liszt,A Calendar Of Classics - A 12 CD Set Of Romantic Classics For Every Month Of The Year,261,Classical,https://cdn-images.dzcdn.net/images/cover/93e76b9c09736eec948a4919f98f9b10/500x500-000000-80-0-0.jpg,6644979
+371,Bolero,Maurice Ravel,A Calendar Of Classics - June,486,Classical,https://cdn-images.dzcdn.net/images/cover/8e2c99a96a76b12add6b23291ddb6ff4/500x500-000000-80-0-0.jpg,6058080
+372,"Swan Lake, Op. 20: Scène (Swan Theme)",Pyotr Ilyich Tchaikovsky,Tchaikovsky Ballet Music Highlights: Swan Lake • The Sleeping Beauty • The Nutcracker,152,Classical,https://cdn-images.dzcdn.net/images/cover/e484e2335c11ba63f6f6e8fee8546ea8/500x500-000000-80-0-0.jpg,63940305
+373,"Valse Sentimentale, Op. 51, No. 6",Pyotr Ilyich Tchaikovsky,Nightmusic: Romantic Encores from the 1994 International Violin Competition of Indianapolis,154,Classical,https://cdn-images.dzcdn.net/images/cover/b18e70eb4aee43ebad6f7c9e1c9d1107/500x500-000000-80-0-0.jpg,63684713
+374,Piano Concerto no. 1 in B-flat Minor (excerpt),Pyotr Ilyich Tchaikovsky,Victoria Day Celebration,211,Classical,https://cdn-images.dzcdn.net/images/cover/ac9738d06d4c79028254018853950db3/500x500-000000-80-0-0.jpg,6762864
+375,Swan Lake - Scene,Pyotr Ilyich Tchaikovsky,150 Classical Masterpieces,195,Classical,https://cdn-images.dzcdn.net/images/cover/e2747e13f7844a41cf6f4dd2e2489127/500x500-000000-80-0-0.jpg,4509222
+376,June: Barcarolle,Pyotr Ilyich Tchaikovsky,Classical Piano Chillout 2,300,Classical,https://cdn-images.dzcdn.net/images/cover/2ad556cb629d01a98a7e4bf2576d5834/500x500-000000-80-0-0.jpg,74783750
+377,"The Nutcracker, Op. 71: Valse des Fleurs",Pyotr Ilyich Tchaikovsky,Tchaikovsky Ballet Music Highlights: Swan Lake • The Sleeping Beauty • The Nutcracker,415,Classical,https://cdn-images.dzcdn.net/images/cover/e484e2335c11ba63f6f6e8fee8546ea8/500x500-000000-80-0-0.jpg,63940324
+378,Einaudi: Experience,Ludovico Einaudi,In A Time Lapse (Deluxe Edition),315,Classical,https://cdn-images.dzcdn.net/images/cover/8846b3f1a8c23bcb2dc23aa31493186b/500x500-000000-80-0-0.jpg,72059729
+379,Fly,Ludovico Einaudi,Cinema,282,Classical,https://cdn-images.dzcdn.net/images/cover/5a87ba5a470682fc0add7dfae644122b/500x500-000000-80-0-0.jpg,1386411742
+380,Divenire,Ludovico Einaudi,Islands - Essential Einaudi,402,Classical,https://cdn-images.dzcdn.net/images/cover/2975f628cc56a60861dcbeff33442040/500x500-000000-80-0-0.jpg,69261831
+381,Primavera,Ludovico Einaudi,Islands - Essential Einaudi,442,Classical,https://cdn-images.dzcdn.net/images/cover/2975f628cc56a60861dcbeff33442040/500x500-000000-80-0-0.jpg,69261838
+382,Memory One,Ludovico Einaudi,Memory One,263,Classical,https://cdn-images.dzcdn.net/images/cover/2c3d4cebda1a8c46da8c366893ba8bfa/500x500-000000-80-0-0.jpg,3751347562
+383,Quattro Passi (Excerpt From),Ludovico Einaudi,New Music Masters,689,Classical,https://cdn-images.dzcdn.net/images/cover/47182c7185b8a0928d60d4bfe9451e2d/500x500-000000-80-0-0.jpg,74100255
+384,"The Well-Tempered Clavier I, Prelude & Fugue No. 1 in C Major, BWV 846 : J.S. Bach: The Well-Tempered Clavier I, Prelude & Fugue No. 1 in C Major, BWV 846: I. Prelude",Lang Lang,"J.S. Bach: The Well-Tempered Clavier, Book 1, BWV 846-869 / Prelude & Fugue in C Major, BWV 846: I. Prelude",139,Classical,https://cdn-images.dzcdn.net/images/cover/834e21466162d7c60721e23cfae3cd4f/500x500-000000-80-0-0.jpg,646298592
+385,"Liebestraum No. 3 in A-Flat Major, S. 541 / 3",Lang Lang,Liszt - My Piano Hero,294,Classical,https://cdn-images.dzcdn.net/images/cover/ae2968567b80f544d4b47797a384e5e1/500x500-000000-80-0-0.jpg,71882409
+386,Richter: The Departure,Lang Lang,Piano Book (Deluxe Edition),151,Classical,https://cdn-images.dzcdn.net/images/cover/834e21466162d7c60721e23cfae3cd4f/500x500-000000-80-0-0.jpg,653772882
+387,"Beethoven: Für Elise, Bagatelle in A Minor, WoO 59",Lang Lang,Piano Book (Deluxe Edition),206,Classical,https://cdn-images.dzcdn.net/images/cover/834e21466162d7c60721e23cfae3cd4f/500x500-000000-80-0-0.jpg,653772872
+388,"베르가마스크 모음곡, CD 82 : Debussy: Clair de lune, CD 82 No. 3",Lang Lang,Piano Book (Deluxe Edition),407,Classical,https://cdn-images.dzcdn.net/images/cover/834e21466162d7c60721e23cfae3cd4f/500x500-000000-80-0-0.jpg,653772902
+389,Satie: Gnossiennes No. 1 - Lent,Lang Lang,The Painted Veil,202,Classical,https://cdn-images.dzcdn.net/images/cover/775ff1729a458913da53b8ddab913b6a/500x500-000000-80-0-0.jpg,67238057
+390,Ave Maria,Yo-Yo Ma,Songs from the Arc of Life,163,Classical,https://cdn-images.dzcdn.net/images/cover/58078f2c5acd4aba947361da7f093861/500x500-000000-80-0-0.jpg,102777542
+391,The Mission: Gabriel's Oboe,Yo-Yo Ma,Essential Yo-Yo Ma,191,Classical,https://cdn-images.dzcdn.net/images/cover/aaaab732698bc49fbcaea84b4c90778d/500x500-000000-80-0-0.jpg,570995
+392,Ár var alda | Dawn of Time,Yo-Yo Ma,RITUAL,306,Classical,https://cdn-images.dzcdn.net/images/cover/58117ad0a4cba6677738e466847fe69a/500x500-000000-80-0-0.jpg,4396155251
+393,"Unaccompanied Cello Suite No. 1 in G major, BWV 1007: I. Prélude",Yo-Yo Ma,Nature at Play: J.S. Bach's Cello Suite No. 1 (Live from the Great Smoky Mountains),153,Classical,https://cdn-images.dzcdn.net/images/cover/e22812725c1fa346d4eadcf68874aa21/500x500-000000-80-0-0.jpg,2419968455
+394,"Symphony No. 6 in F Major, Op. 68, ""Pastorale"": I. Allegro ma non troppo, ""Awakening of cheerful feelings on arriving in the count",Yo-Yo Ma,"Beethoven for Three: Symphony No. 6 ""Pastorale"" and Op. 1, No. 3",711,Classical,https://cdn-images.dzcdn.net/images/cover/bf5662fcde03963adedcdf125c0c6b06/500x500-000000-80-0-0.jpg,1921195877
+395,"Cello Suite No. 1 in G Major, BWV 1007: I. Prélude",Yo-Yo Ma,Yo-Yo Ma Plays Bach & Boccherini,146,Classical,https://cdn-images.dzcdn.net/images/cover/1bf540c562934d40d3a328fe3dbdbbf8/500x500-000000-80-0-0.jpg,489105112
+396,Cornfield Chase,Hans Zimmer,Interstellar (Original Motion Picture Soundtrack) (Expanded Edition),126,Classical,https://cdn-images.dzcdn.net/images/cover/4193cfd449576b01d33adeb54c2589ce/500x500-000000-80-0-0.jpg,1137370842
+397,Time,Hans Zimmer,Inception (Music from the Motion Picture),275,Classical,https://cdn-images.dzcdn.net/images/cover/937f53e1a199b4d3bd34deccc9f1fe1a/500x500-000000-80-0-0.jpg,6524423
+398,A Time of Quiet Between the Storms,Hans Zimmer,Dune: Part Two (Original Motion Picture Soundtrack),261,Classical,https://cdn-images.dzcdn.net/images/cover/744c9e87c3b0365df4a9553f69d54d51/500x500-000000-80-0-0.jpg,2670920782
+399,Day One (Interstellar Theme),Hans Zimmer,Interstellar (Original Motion Picture Soundtrack) (Expanded Edition),199,Classical,https://cdn-images.dzcdn.net/images/cover/4193cfd449576b01d33adeb54c2589ce/500x500-000000-80-0-0.jpg,1137370862
+400,Kiss the Ring,Hans Zimmer,Dune: Part Two (Original Motion Picture Soundtrack),192,Classical,https://cdn-images.dzcdn.net/images/cover/744c9e87c3b0365df4a9553f69d54d51/500x500-000000-80-0-0.jpg,2670920962
+401,F1,Hans Zimmer,F1 The Album (Cinematic Edition),193,Classical,https://cdn-images.dzcdn.net/images/cover/04fc92712f724ceb3aef570fa09fed48/500x500-000000-80-0-0.jpg,3434062861
+402,River Flows in You,Yiruma,The Best - Reminiscent 10th Anniversary,218,Classical,https://cdn-images.dzcdn.net/images/cover/56ea9092d040cb80d648d5efd24d7919/500x500-000000-80-0-0.jpg,15026096
+403,Kiss the Rain,Yiruma,The Best - Reminiscent 10th Anniversary,300,Classical,https://cdn-images.dzcdn.net/images/cover/56ea9092d040cb80d648d5efd24d7919/500x500-000000-80-0-0.jpg,15026098
+404,We Contain Multitudes — piano reworks,Yiruma,some kind of peace — piano reworks,264,Classical,https://cdn-images.dzcdn.net/images/cover/fd6b85bb010503b91d9fc8ec49f4971d/500x500-000000-80-0-0.jpg,1976776627
+405,May Be,Yiruma,The Best - Reminiscent 10th Anniversary,306,Classical,https://cdn-images.dzcdn.net/images/cover/56ea9092d040cb80d648d5efd24d7919/500x500-000000-80-0-0.jpg,15026099
+406,Joy,Yiruma,Joy,215,Classical,https://cdn-images.dzcdn.net/images/cover/3edcc0fa0f688db5bcd07ad9d9f82680/500x500-000000-80-0-0.jpg,1470217192
+407,Do You?,Yiruma,The Best - Reminiscent 10th Anniversary,292,Classical,https://cdn-images.dzcdn.net/images/cover/56ea9092d040cb80d648d5efd24d7919/500x500-000000-80-0-0.jpg,15026100
+408,"3 Gymnopédies: No. 1, Lent et douloureux",KHATIA BUNIATISHVILI,Labyrinth,211,Classical,https://cdn-images.dzcdn.net/images/cover/95af8dd50812eb89e714b0a4a21c2416/500x500-000000-80-0-0.jpg,1086622472
+409,"Chopin: Nocturne Op. 27, No. 2",KHATIA BUNIATISHVILI,"Chopin: Nocturne Op. 27, No. 2",390,Classical,https://cdn-images.dzcdn.net/images/cover/0fe11df82b0f4cd802fb3ed6756d93bd/500x500-000000-80-0-0.jpg,1770962987
+410,"Mozart: Piano Concerto No. 23 in A Major, K. 488: II. Adagio",KHATIA BUNIATISHVILI,Mozart: Piano Concertos Nos. 20 & 23,442,Classical,https://cdn-images.dzcdn.net/images/cover/7cfb9a3226c01e7c8979cfde30e01324/500x500-000000-80-0-0.jpg,3033658661
+411,"Concerto in D Minor, BWV 974: II. Adagio",KHATIA BUNIATISHVILI,Labyrinth,231,Classical,https://cdn-images.dzcdn.net/images/cover/95af8dd50812eb89e714b0a4a21c2416/500x500-000000-80-0-0.jpg,1086622632
+412,"Waltz in C-sharp minor, Op. 64 No. 2",KHATIA BUNIATISHVILI,Chopin: Works for Piano,199,Classical,https://cdn-images.dzcdn.net/images/cover/ac8fb43a3a7114716b767ffebac5b031/500x500-000000-80-0-0.jpg,71719293
+413,"Mozart: Piano Concerto No. 20 in D Minor, K.466: I. Allegro",KHATIA BUNIATISHVILI,Mozart: Piano Concertos Nos. 20 & 23,804,Classical,https://cdn-images.dzcdn.net/images/cover/7cfb9a3226c01e7c8979cfde30e01324/500x500-000000-80-0-0.jpg,3033658621
+414,"6 Sonatas for Violin Solo, Op. 27 / Sonata No. 1 in G Minor : Ysaÿe: 6 Sonatas for Violin Solo, Op. 27 / Sonata No. 1 in G Minor: I. Grave",Hilary Hahn,"Ysaÿe: 6 Sonatas for Violin Solo, Op. 27",347,Classical,https://cdn-images.dzcdn.net/images/cover/a7cfab972bd8268214478d9fc097dd66/500x500-000000-80-0-0.jpg,2358273805
+415,Richter: Mercy (Live),Hilary Hahn,Retrospective,320,Classical,https://cdn-images.dzcdn.net/images/cover/1262bc6b99164bc68443bacb2c403975/500x500-000000-80-0-0.jpg,449187992
+416,"Violin Concerto in A Minor, Op. 53, B. 108 : Dvořák: Violin Concerto in A Minor, Op. 53, B. 108: I. Allegro ma non troppo",Hilary Hahn,Eclipse,733,Classical,https://cdn-images.dzcdn.net/images/cover/f4cf9204515d92a834cb05502937f120/500x500-000000-80-0-0.jpg,1939641967
+417,Instant Crush (feat. Julian Casablancas),Daft Punk,Random Access Memories,337,Electronic,https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/500x500-000000-80-0-0.jpg,67238732
+418,Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers),Daft Punk,Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers),248,Electronic,https://cdn-images.dzcdn.net/images/cover/bc49adb87758e0c8c4e508a9c5cce85d/500x500-000000-80-0-0.jpg,66609426
+419,One More Time,Daft Punk,Discovery,320,Electronic,https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/500x500-000000-80-0-0.jpg,3135553
+420,Veridis Quo,Daft Punk,Discovery,345,Electronic,https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/500x500-000000-80-0-0.jpg,3135563
+421,Around the World,Daft Punk,Homework,429,Electronic,https://cdn-images.dzcdn.net/images/cover/b870579c8650cd59b1cce656dde2ef17/500x500-000000-80-0-0.jpg,3129775
+422,Da Funk,Daft Punk,Homework,328,Electronic,https://cdn-images.dzcdn.net/images/cover/b870579c8650cd59b1cce656dde2ef17/500x500-000000-80-0-0.jpg,3129772
+423,Titanium (feat. Sia),David Guetta,Nothing but the Beat (Ultimate Edition),245,Electronic,https://cdn-images.dzcdn.net/images/cover/52330286cb5008805253fd77c7111d3f/500x500-000000-80-0-0.jpg,62847142
+424,Memories (feat. Kid Cudi),David Guetta,Memories (feat. Kid Cudi),210,Electronic,https://cdn-images.dzcdn.net/images/cover/cadee1e42f92abf85b07dff16f7fc195/500x500-000000-80-0-0.jpg,5594020
+425,Gone Gone Gone,David Guetta,Gone Gone Gone,198,Electronic,https://cdn-images.dzcdn.net/images/cover/34fdbc4aa1b7552d23d19117b02593d8/500x500-000000-80-0-0.jpg,3580188661
+426,Sexy Bitch (feat. Akon),David Guetta,One More Love,195,Electronic,https://cdn-images.dzcdn.net/images/cover/052de888ea3a0a6f30d564850a07967d/500x500-000000-80-0-0.jpg,673165762
+427,Say My Name,David Guetta,7,198,Electronic,https://cdn-images.dzcdn.net/images/cover/c292dc8a43814f6617f0e24e62c33489/500x500-000000-80-0-0.jpg,553056592
+428,Together,David Guetta,Together,153,Electronic,https://cdn-images.dzcdn.net/images/cover/fa80d8f1f1d34199878977ab8fab263f/500x500-000000-80-0-0.jpg,3434402411
+429,This Is What You Came For,Calvin Harris,This Is What You Came For,222,Electronic,https://cdn-images.dzcdn.net/images/cover/b8af7ff13a47e2775307299843da9b36/500x500-000000-80-0-0.jpg,123883254
+430,Summer,Calvin Harris,Motion,221,Electronic,https://cdn-images.dzcdn.net/images/cover/a72e5db10e9168cd6f5065fbe750cdbb/500x500-000000-80-0-0.jpg,88936747
+431,Outside (feat. Ellie Goulding),Calvin Harris,Motion,226,Electronic,https://cdn-images.dzcdn.net/images/cover/a72e5db10e9168cd6f5065fbe750cdbb/500x500-000000-80-0-0.jpg,88936743
+432,Feel So Close (Radio Edit),Calvin Harris,Feel So Close,206,Electronic,https://cdn-images.dzcdn.net/images/cover/d45400b10f16a8433f85b5ddef3bfafb/500x500-000000-80-0-0.jpg,13040252
+433,How Deep Is Your Love,Calvin Harris,How Deep Is Your Love,212,Electronic,https://cdn-images.dzcdn.net/images/cover/5f79dbfc625337959420585635b03e91/500x500-000000-80-0-0.jpg,103996098
+434,Promises,Calvin Harris,Promises,213,Electronic,https://cdn-images.dzcdn.net/images/cover/0462e8724b04151a5d347b0b06579272/500x500-000000-80-0-0.jpg,542335432
+435,The Nights,Avicii,The Days / Nights (EP),179,Electronic,https://cdn-images.dzcdn.net/images/cover/6e58a99f59a150e9b4aefbeb2d6fc856/500x500-000000-80-0-0.jpg,90632837
+436,Levels (Radio Edit),Avicii,Levels,199,Electronic,https://cdn-images.dzcdn.net/images/cover/30bc3d8c348ddddb00c44f28d3120ac5/500x500-000000-80-0-0.jpg,14383880
+437,Waiting For Love,Avicii,Stories,228,Electronic,https://cdn-images.dzcdn.net/images/cover/6fe420c62b5696019b9359b689785086/500x500-000000-80-0-0.jpg,107346368
+438,Hey Brother,Avicii,True,254,Electronic,https://cdn-images.dzcdn.net/images/cover/ec97306735b46ec334e0ce562290775b/500x500-000000-80-0-0.jpg,70266758
+439,Addicted To You,Avicii,True,148,Electronic,https://cdn-images.dzcdn.net/images/cover/ec97306735b46ec334e0ce562290775b/500x500-000000-80-0-0.jpg,70266759
+440,I Could Be The One (Avicii Vs. Nicky Romero) (Radio Edit),Avicii,I Could Be The One [Avicii vs Nicky Romero],208,Electronic,https://cdn-images.dzcdn.net/images/cover/932dfa45ef2413ce4dbe8bac14f5a300/500x500-000000-80-0-0.jpg,63017512
+441,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",Justice,"Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",224,Electronic,https://cdn-images.dzcdn.net/images/cover/8772a255e44ebb7acdb7d6ca5030ed5f/500x500-000000-80-0-0.jpg,4342358342
+442,My Only Vice (feat. The Weeknd),Justice,Grand Theft Auto VI: The Album,299,Electronic,https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/500x500-000000-80-0-0.jpg,4473523522
+443,Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score],Justice,Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score],190,Electronic,https://cdn-images.dzcdn.net/images/cover/e79f46f73f256fb9f7dcacc0cc344d1b/500x500-000000-80-0-0.jpg,4405706101
+444,Flower In A Hurricane,Justice,Grand Theft Auto VI: The Album,221,Electronic,https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/500x500-000000-80-0-0.jpg,4343840832
+445,Pusher (feat. Gesaffelstein) [From GTAVI: Original Score],Justice,Pusher (feat. Gesaffelstein) [From GTAVI: Original Score],422,Electronic,https://cdn-images.dzcdn.net/images/cover/e79f46f73f256fb9f7dcacc0cc344d1b/500x500-000000-80-0-0.jpg,4366689721
+446,The Night's Coming (feat. Djo),Justice,Grand Theft Auto VI: Original Score,258,Electronic,https://cdn-images.dzcdn.net/images/cover/e79f46f73f256fb9f7dcacc0cc344d1b/500x500-000000-80-0-0.jpg,4468146032
+447,Go,The Chemical Brothers,Born In The Echoes,261,Electronic,https://cdn-images.dzcdn.net/images/cover/673a0ccd9005245dead1afd78589307a/500x500-000000-80-0-0.jpg,103480110
+448,Hey Boy Hey Girl,The Chemical Brothers,Surrender,290,Electronic,https://cdn-images.dzcdn.net/images/cover/269d141e05d38d3bad414f16b8f047fe/500x500-000000-80-0-0.jpg,3135034
+449,Galvanize,The Chemical Brothers,Push The Button,392,Electronic,https://cdn-images.dzcdn.net/images/cover/51d7e6bb289a89b531aaa7d047baa6ea/500x500-000000-80-0-0.jpg,3130293
+450,Asleep From Day,The Chemical Brothers,Surrender,287,Electronic,https://cdn-images.dzcdn.net/images/cover/269d141e05d38d3bad414f16b8f047fe/500x500-000000-80-0-0.jpg,3135032
+451,Do It Again,The Chemical Brothers,We Are The Night,333,Electronic,https://cdn-images.dzcdn.net/images/cover/9ec0ff747537ab7cf35ae49cd710aa2e/500x500-000000-80-0-0.jpg,721266632
+452,Wide Open,The Chemical Brothers,Born In The Echoes,355,Electronic,https://cdn-images.dzcdn.net/images/cover/673a0ccd9005245dead1afd78589307a/500x500-000000-80-0-0.jpg,103480128
+453,Strobe,Deadmau5,Strobe,633,Electronic,https://cdn-images.dzcdn.net/images/cover/fb96300330027d5e4706a948c1bbe05a/500x500-000000-80-0-0.jpg,5150304
+454,Not Exactly,Deadmau5,5 years of mau5,556,Electronic,https://cdn-images.dzcdn.net/images/cover/d6e889f65b53abd790f193e72ec53b84/500x500-000000-80-0-0.jpg,89844275
+455,I Remember (John Summit Remix),Deadmau5,I Remember (John Summit Remix),240,Electronic,https://cdn-images.dzcdn.net/images/cover/787009882115824e260619c203594d65/500x500-000000-80-0-0.jpg,2353878735
+456,Monophobia (feat. Rob Swire),Deadmau5,mau5ville: Level 1,214,Electronic,https://cdn-images.dzcdn.net/images/cover/e5151d7cdf70630ab9431c1e17939921/500x500-000000-80-0-0.jpg,3442334171
+457,Polaris,Deadmau5,mau5trap '17,585,Electronic,https://cdn-images.dzcdn.net/images/cover/33d45ae5de79bb6d89686d3c5175f6ac/500x500-000000-80-0-0.jpg,3365663911
+458,My Heart Has Teeth (feat. Skylar Grey),Deadmau5,Resident Evil (Soundtrack from the Netflix Series),289,Electronic,https://cdn-images.dzcdn.net/images/cover/8b2d45d1d7f08e0e4f7a703ee361c3cd/500x500-000000-80-0-0.jpg,1814245907
+459,Make It Bun Dem,Skrillex,Make It Bun Dem,213,Electronic,https://cdn-images.dzcdn.net/images/cover/40ab9c65f8abe0bf3268d77e3fbba30b/500x500-000000-80-0-0.jpg,25746431
+460,Purple Lamborghini,Skrillex,Purple Lamborghini,215,Electronic,https://cdn-images.dzcdn.net/images/cover/552f4b953a02ecb92268b1c7a80d9b2d/500x500-000000-80-0-0.jpg,128949480
+461,Rumble,Skrillex,Rumble,146,Electronic,https://cdn-images.dzcdn.net/images/cover/b30861d4d12ed226aa37653777f94488/500x500-000000-80-0-0.jpg,2077255967
+462,Supersonic (my existence),Skrillex,Supersonic (my existence),165,Electronic,https://cdn-images.dzcdn.net/images/cover/0255bcabe0fe1a7eba082408cfd75a80/500x500-000000-80-0-0.jpg,1394903512
+463,Don’t Go,Skrillex,Don’t Go,168,Electronic,https://cdn-images.dzcdn.net/images/cover/6f78f04653c6b485b4eb4095452f3a47/500x500-000000-80-0-0.jpg,1468488982
+464,HUMBLE. (SKRILLEX REMIX),Skrillex,HUMBLE. (SKRILLEX REMIX),156,Electronic,https://cdn-images.dzcdn.net/images/cover/264b3b6ba639ab6a22c4c781c5f3cbba/500x500-000000-80-0-0.jpg,412241052
+465,Stole the Show,Kygo,Stole the Show,223,Electronic,https://cdn-images.dzcdn.net/images/cover/5a96a24fce83fe1533ea01ecd5e68598/500x500-000000-80-0-0.jpg,96818170
+466,Firestone,Kygo,Firestone,273,Electronic,https://cdn-images.dzcdn.net/images/cover/28a8beab24b92bcbbd1e80df83c4bd24/500x500-000000-80-0-0.jpg,90726629
+467,It Ain't Me,Kygo,Stargazing - EP,220,Electronic,https://cdn-images.dzcdn.net/images/cover/b94ed38d0e5902e2f097c4e25f078bcd/500x500-000000-80-0-0.jpg,409166182
+468,Whatever,Kygo,Whatever,181,Electronic,https://cdn-images.dzcdn.net/images/cover/81122a1cd6f057ba510cfb6673601df0/500x500-000000-80-0-0.jpg,2615621912
+469,Before You Know It,Kygo,Before You Know It,173,Electronic,https://cdn-images.dzcdn.net/images/cover/8704a3d688494ad4febb6376504f8949/500x500-000000-80-0-0.jpg,4325035192
+470,Born To Be Yours,Kygo,Born To Be Yours,193,Electronic,https://cdn-images.dzcdn.net/images/cover/c288a08d946253bd81c6dd2243b748dc/500x500-000000-80-0-0.jpg,511515962
+471,In the Name of Love,Martin Garrix,In the Name of Love,196,Electronic,https://cdn-images.dzcdn.net/images/cover/eed47f7aa8765df6c4e8891a4a70d298/500x500-000000-80-0-0.jpg,129313094
+472,Repeat It,Martin Garrix,Repeat It,191,Electronic,https://cdn-images.dzcdn.net/images/cover/47ef4963bb2745ad46e4c049e50c0ca9/500x500-000000-80-0-0.jpg,3989395981
+473,This Dream Of You,Martin Garrix,This Dream Of You,286,Electronic,https://cdn-images.dzcdn.net/images/cover/d740d9c223916ee6b696b51b8c5857a4/500x500-000000-80-0-0.jpg,4287667172
+474,Animals,Martin Garrix,Animals,304,Electronic,https://cdn-images.dzcdn.net/images/cover/97c1918368d8ed3b0bea34d0785d4db0/500x500-000000-80-0-0.jpg,2102633427
+475,Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy),Martin Garrix,Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy),166,Electronic,https://cdn-images.dzcdn.net/images/cover/6c1e1b7c4c1545a2c3e6bd85a070129b/500x500-000000-80-0-0.jpg,669567072
+476,High On Life (feat. Bonn),Martin Garrix,High On Life (feat. Bonn),230,Electronic,https://cdn-images.dzcdn.net/images/cover/72a5183ae3d7f7bc9420e6abd3487322/500x500-000000-80-0-0.jpg,532182272
+477,Marea (we’ve lost dancing),Fred again..,Marea (we’ve lost dancing),285,Electronic,https://cdn-images.dzcdn.net/images/cover/0cd6c8b99dd8456829ca0c711068842f/500x500-000000-80-0-0.jpg,1239694902
+478,Lights Burn (Sidhu tour version),Fred again..,Lights Burn (Sidhu tour version),181,Electronic,https://cdn-images.dzcdn.net/images/cover/4d38468464625482d612550b251f12b1/500x500-000000-80-0-0.jpg,4484436992
+479,Victory Lap,Fred again..,Victory Lap,165,Electronic,https://cdn-images.dzcdn.net/images/cover/a2d11ecbbf17e4a5f539124ac42ad714/500x500-000000-80-0-0.jpg,3413895391
+480,Talk of the Town,Fred again..,Talk of the Town,193,Electronic,https://cdn-images.dzcdn.net/images/cover/16ac4914df091d2702116c65cd35034b/500x500-000000-80-0-0.jpg,3635565332
+481,Turn On The Lights again.. (feat. Future),Fred again..,Turn On The Lights again.. (feat. Future),267,Electronic,https://cdn-images.dzcdn.net/images/cover/13404b45cca5cae125c389ef27d259af/500x500-000000-80-0-0.jpg,1832599647
+482,Lights Burn Dimmer,Fred again..,Lights Burn Dimmer,260,Electronic,https://cdn-images.dzcdn.net/images/cover/bf4cc920f89823e11aec17d4255367ea/500x500-000000-80-0-0.jpg,3825891951
+483,Latch,Disclosure,Settle (Special Edition),257,Electronic,https://cdn-images.dzcdn.net/images/cover/e44468007c45f2523d056a0b19eed80a/500x500-000000-80-0-0.jpg,75526535
+484,You & Me (Flume Remix),Disclosure,Settle (Special Edition),282,Electronic,https://cdn-images.dzcdn.net/images/cover/e44468007c45f2523d056a0b19eed80a/500x500-000000-80-0-0.jpg,75526566
+485,Tondo,Disclosure,Ecstasy,329,Electronic,https://cdn-images.dzcdn.net/images/cover/fcb61c22f2b6ca1973d07aaa9b68f95f/500x500-000000-80-0-0.jpg,885578002
+486,The Sun Comes Up Tremendous,Disclosure,The Sun Comes Up Tremendous,213,Electronic,https://cdn-images.dzcdn.net/images/cover/832d848241c65d4cc2b6e8f244a546fc/500x500-000000-80-0-0.jpg,3886708461
+487,Help Me Lose My Mind (feat. London Grammar),Disclosure,If You Wait (Deluxe Version),244,Electronic,https://cdn-images.dzcdn.net/images/cover/f26fbb4cdebd04aaf81c140de338bfe8/500x500-000000-80-0-0.jpg,143581086
+488,White Noise,Disclosure,Settle (Deluxe Version),278,Electronic,https://cdn-images.dzcdn.net/images/cover/852c5b27f0d710e29c7be01a33608747/500x500-000000-80-0-0.jpg,67563952
+489,Porcelain,Moby,Play,244,Electronic,https://cdn-images.dzcdn.net/images/cover/b72d7a70617245409b2a1927a7a02488/500x500-000000-80-0-0.jpg,3786204992
+490,Natural Blues,Moby,Play,253,Electronic,https://cdn-images.dzcdn.net/images/cover/b72d7a70617245409b2a1927a7a02488/500x500-000000-80-0-0.jpg,3786205082
+491,In This World,Moby,18,242,Electronic,https://cdn-images.dzcdn.net/images/cover/dca4829ea6e4cc630bbc5dfefa93af54/500x500-000000-80-0-0.jpg,3785448172
+492,Why Does My Heart Feel So Bad?,Moby,Play,266,Electronic,https://cdn-images.dzcdn.net/images/cover/b72d7a70617245409b2a1927a7a02488/500x500-000000-80-0-0.jpg,3786205012
+493,Flower,Moby,Play (The B Sides),206,Electronic,https://cdn-images.dzcdn.net/images/cover/a6428508effd5e210b0c00564b58a861/500x500-000000-80-0-0.jpg,3786228352
+494,When It's Cold I'd Like to Die,Moby,When It's Cold I'd Like to Die,256,Electronic,https://cdn-images.dzcdn.net/images/cover/7d8f2b705ef5d8bcc0425656a21fa9de/500x500-000000-80-0-0.jpg,3805785542
+495,Nightcall,Kavinsky,Nightcall,179,Electronic,https://cdn-images.dzcdn.net/images/cover/c95fdb7a15907c0c2d4e2ee999beeb05/500x500-000000-80-0-0.jpg,2992806421
+496,Roadgame,Kavinsky,OutRun,224,Electronic,https://cdn-images.dzcdn.net/images/cover/e57b7aba14f763eb61ac2ff495288d04/500x500-000000-80-0-0.jpg,64920076
+497,Odd Look,Kavinsky,Odd Look,253,Electronic,https://cdn-images.dzcdn.net/images/cover/e5d5b2e96b6d3ace73355c8114da5f07/500x500-000000-80-0-0.jpg,68405882
+498,Pacific Coast Highway,Kavinsky,Nightcall,344,Electronic,https://cdn-images.dzcdn.net/images/cover/7f9ecda862091716e4e8f74a7e115f93/500x500-000000-80-0-0.jpg,62496772
+499,Outsider,Kavinsky,Reborn,280,Electronic,https://cdn-images.dzcdn.net/images/cover/0395640f5d64827eb0aa50d5ff900077/500x500-000000-80-0-0.jpg,1689957307

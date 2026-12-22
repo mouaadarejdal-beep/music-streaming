@@ -1,6 +1,6 @@
 """Démonstration de bout en bout du projet Music Streaming.
 
-Usage : python main.py [--morceaux N] [--utilisateurs U] [--seed S]
+Usage : python main.py [--reel | --morceaux N] [--utilisateurs U] [--seed S]
 """
 
 import argparse
@@ -10,6 +10,7 @@ from catalog.bst import construire_abr
 from catalog.merge_servers import fusionner_classements
 from catalog.search import recherche_naive
 from catalog.sorting import tri_fusion
+from data.catalogue_reel import charger_catalogue
 from data.generator import (
     generer_catalogue,
     generer_historique,
@@ -39,17 +40,21 @@ def chrono(f, *args, **kwargs):
 def main():
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--morceaux", type=int, default=50_000)
+    p.add_argument("--reel", action="store_true", help="vrais morceaux de data/morceaux.csv")
     p.add_argument("--utilisateurs", type=int, default=500)
     p.add_argument("--ecoutes", type=int, default=60, help="écoutes par utilisateur")
     p.add_argument("--seed", type=int, default=42)
     args = p.parse_args()
 
-    titre("Données synthétiques")
-    catalogue, ms = chrono(generer_catalogue, args.morceaux, seed=args.seed)
+    titre("Données")
+    if args.reel:
+        catalogue, ms = chrono(charger_catalogue)
+    else:
+        catalogue, ms = chrono(generer_catalogue, args.morceaux, seed=args.seed)
     utilisateurs = generer_utilisateurs(args.utilisateurs, catalogue, seed=args.seed + 1)
     historique = generer_historique(utilisateurs, catalogue, args.ecoutes, seed=args.seed + 2)
     nb_artistes = len({m.artiste for m in catalogue})
-    print(f"{len(catalogue)} morceaux, {nb_artistes} artistes générés en {ms:.0f} ms")
+    print(f"{len(catalogue)} morceaux, {nb_artistes} artistes chargés en {ms:.0f} ms")
     print(f"{len(utilisateurs)} utilisateurs, {len(historique)} écoutes")
 
     # --- Piste 1 ----------------------------------------------------

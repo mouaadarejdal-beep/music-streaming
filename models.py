@@ -13,6 +13,7 @@ class Morceau:
     album: str
     duree: int  # en secondes
     genre: str
+    pochette: str = ""  # adresse de l'image (catalogue réel seulement)
 
 
 @dataclass(slots=True)
