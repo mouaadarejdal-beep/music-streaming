@@ -2,7 +2,8 @@
 
 
 def _valeur(morceau, cle):
-    valeur = getattr(morceau, cle)
+    """cle est un nom d'attribut ou une fonction ; les chaînes sont comparées sans casse."""
+    valeur = cle(morceau) if callable(cle) else getattr(morceau, cle)
     return valeur.lower() if isinstance(valeur, str) else valeur
 
 

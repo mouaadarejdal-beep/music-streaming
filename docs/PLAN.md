@@ -71,7 +71,7 @@ Les algorithmes accèdent aux champs par `getattr(m, cle)` pour rester génériq
 - `generer_historique(utilisateurs, catalogue, ecoutes_par_utilisateur, seed)`
   `-> list[Ecoute]` : 70 % des écoutes vont aux artistes favoris, 30 % à
   d'autres morceaux des genres préférés (biais vers les plus populaires).
-  Horodatages croissants.
+  Horodatages croissants pour chaque utilisateur.
 
 ## 5. Piste 1 — Catalogue et recherche (fait, puis réorganisé)
 
@@ -81,7 +81,7 @@ Les algorithmes accèdent aux champs par `getattr(m, cle)` pour rester génériq
 | `ABRCatalogue.inserer / rechercher_artiste` | O(h), h ∈ [log n, n] ; insertion itérative |
 | `ABRCatalogue.lister_entre_lettres(a, b)` | O(h + k) |
 | `ABRCatalogue.hauteur()` | O(n) itératif |
-| `tri_fusion(morceaux, cle, decroissant)` | O(n log n), stable |
+| `tri_fusion(morceaux, cle, decroissant)` (cle : attribut ou fonction) | O(n log n), stable |
 | `fusionner_classements(classements, cle, decroissant)` | O(n log k) par fusions deux à deux |
 
 Corrections apportées : noms d'artistes variés (avant, tous valaient
@@ -121,20 +121,27 @@ pour les chaînes, identité pour les entiers, combinaison pour les tuples.
 - **Graphe** (`Graphe`, non orienté, pondéré, listes d'adjacence) :
   `ajouter_arete`, `voisins`, `parcours_largeur`, `dijkstra(source, cible,
   cout)` avec notre `Tas` (O((V+E) log V)), `composantes(seuil)` par BFS sur
-  les arêtes de poids ≥ seuil.
+  les arêtes de poids ≥ seuil, `propagation_etiquettes()` pour détecter des
+  communautés (O(itérations · (V+E)), graine fixe).
 - **Graphe des goûts** : un nœud par artiste, une arête pondérée par le nombre
   d'utilisateurs qui écoutent les deux artistes. Le coût d'une arête pour
   Dijkstra vaut `1 / poids`, si bien que deux artistes proches sont reliés
   par un chemin court.
-- **Recommandations** :
-  - `artistes_similaires(graphe, artiste, k)` : voisins les plus lourds, via `top_k`.
-  - `recommander_morceaux(utilisateur_id, historique, catalogue, graphe, k)` :
+- **Recommandations** : la classe `MoteurRecommandation(catalogue, historique)`
+  construit une seule fois les compteurs d'écoutes et les profils
+  (`TableHachage`) ainsi que le graphe, puis propose :
+  - `top_morceaux(k)` : le Top 10, via `top_k`.
+  - `artistes_similaires(artiste, k)` : voisins les plus lourds, via `top_k`.
+  - `recommander_morceaux(utilisateur_id, k)` :
     l'affinité d'un artiste vaut la somme des poids des arêtes qui le relient
     aux artistes déjà écoutés par l'utilisateur, pondérée par ses écoutes. On
     renvoie ensuite les morceaux les plus écoutés, pas encore entendus, des
-    artistes de meilleure affinité.
-  - `chemin_entre_artistes` : Dijkstra.
-  - `communautes` : composantes connexes au-delà d'un seuil de poids.
+    artistes de meilleure affinité. Sans historique, on se replie sur le top global.
+  - `chemin_entre_artistes(a, b)` : Dijkstra.
+  - `communautes()` : propagation d'étiquettes pondérée. Sur les données
+    générées, elle retrouve les 6 genres (environ 90 % de pureté), alors que les
+    composantes connexes (`composantes(seuil)`, gardées pour comparer) donnent
+    soit un bloc géant, soit des miettes.
 
 ## 8. Tests (`tests/`, `python -m unittest`)
 
@@ -147,7 +154,9 @@ connu.
 ## 9. Benchmarks (`benchmarks/run.py`)
 
 Mesures en ms (moyenne de plusieurs exécutions) pour 1 000, 10 000, 100 000
-et 1 000 000 morceaux. L'option `--max` limite la taille.
+et 1 000 000 morceaux. L'option `--max` limite la taille (100 000 par défaut).
+L'ABR dégénéré n'est mesuré que jusqu'à 10 000 morceaux, car sa construction
+coûte O(n · nb_artistes). La table de hachage n'est mesurée que jusqu'à 100 000.
 
 1. Recherche naïve contre ABR construit aléatoirement contre ABR construit sur un catalogue trié, avec la hauteur.
 2. `tri_fusion` contre `sorted` (référence).
