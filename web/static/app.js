@@ -55,8 +55,8 @@ function tableMorceaux(morceaux, { ecoutes = false, playlist = null } = {}) {
       <td class="t-cov"><img loading="lazy" src="${h(m.pochette)}" alt=""><button data-action="jouer" aria-label="Lire ${h(m.titre)}">${I.play}</button></td>
       <td class="titre" title="${h(m.titre)}">${h(m.titre)}</td>
       <td class="acts">
-        <button data-action="ensuite" title="Lire ensuite (file de priorité)">${I.ensuite}</button>
-        <button data-action="file" title="Ajouter à la file d'attente (FIFO)">${I.file}</button>
+        <button data-action="ensuite" title="Lire ensuite">${I.ensuite}</button>
+        <button data-action="file" title="Ajouter à la file d'attente">${I.file}</button>
         ${playlist
           ? `<button data-action="pl-haut" title="Monter">${I.haut}</button><button data-action="pl-bas" title="Descendre">${I.bas}</button><button data-action="pl-retirer" title="Retirer de la playlist">${I.retirer}</button>`
           : `<button data-action="menu-playlist" title="Ajouter à une playlist">${I.plus}</button>`}
@@ -108,7 +108,7 @@ async function vueAccueil() {
     <section class="section accueil-hero">
       <div>
         <h1 class="h-display">Bonjour, ${h(d.utilisateur.pseudo)}</h1>
-        <p class="sous-titre">Profil simulé à partir de l'historique d'écoute généré.</p>
+        <p class="sous-titre">Tes genres et tes artistes du moment.</p>
         <div class="chips">
           ${d.utilisateur.genres.map((g) => `<a class="chip violet" href="#/genre/${encodeURIComponent(g)}">${h(g)}</a>`).join("")}
           ${d.utilisateur.favoris.map((a) => `<a class="chip" href="${lienArtiste(a)}">${h(a)}</a>`).join("")}
@@ -118,7 +118,7 @@ async function vueAccueil() {
     </section>
 
     <section class="section">
-      <div class="section-head"><h2>Top 10 des écoutes</h2><p>Tas-min de taille 10 · O(n log k)</p></div>
+      <div class="section-head"><h2>Top 10 des écoutes</h2><p>Les morceaux les plus écoutés en ce moment</p></div>
       <div class="top10" data-suite="${suiteTop}">
         ${d.top.map((m, i) => `
           <div class="item" data-id="${m.id}" data-action="jouer" role="button" tabindex="0">
@@ -130,7 +130,7 @@ async function vueAccueil() {
     </section>
 
     <section class="section">
-      <div class="section-head"><h2>Pour vous</h2><p>Graphe des goûts · artistes voisins pas encore écoutés</p></div>
+      <div class="section-head"><h2>Pour vous</h2><p>Des artistes proches de tes goûts, à découvrir</p></div>
       <div class="grille" data-suite="${d.recommandations.map((m) => m.id).join(",")}">${d.recommandations.map(carteMorceau).join("")}</div>
     </section>
 
@@ -161,8 +161,7 @@ async function vueArtiste(nom) {
   const d = await api("artiste?nom=" + encodeURIComponent(nom));
   vue.innerHTML = `
     ${hero({ kicker: `Artiste · ${d.genre}`, titre: d.nom, pochette: d.pochette,
-      meta: [`${d.morceaux.length} morceaux`, dureeLongue(d.duree_totale), `${nf.format(d.ecoutes)} écoutes`],
-      sous: "Morceaux trouvés par l'ABR en O(h), triés par écoutes avec le tri fusion." })}
+      meta: [`${d.morceaux.length} morceaux`, dureeLongue(d.duree_totale), `${nf.format(d.ecoutes)} écoutes`] })}
     <div class="actions">
       <button class="big-play" data-action="jouer-tout" aria-label="Tout lire">${I.play}</button>
       <button class="pill-btn violet" data-action="quiz-ouvrir" data-artiste="${h(d.nom)}">${I.quiz} Quiz 100 % ${h(d.nom)}</button>
@@ -170,7 +169,7 @@ async function vueArtiste(nom) {
     </div>
     ${tableMorceaux(d.morceaux, { ecoutes: true })}
     ${d.similaires.length ? `<section class="section">
-      <div class="section-head"><h2>Artistes similaires</h2><p>Voisins les plus lourds dans le graphe des co-écoutes</p></div>
+      <div class="section-head"><h2>Artistes similaires</h2><p>Écoutés par les mêmes auditeurs</p></div>
       <div class="grille">${d.similaires.map((a) => carteArtiste(a, `${a.poids} auditeur${a.poids > 1 ? "s" : ""} en commun`)).join("")}</div>
     </section>` : ""}`;
 }
@@ -202,22 +201,14 @@ async function vuePlaylist(nom) {
       <button class="pill-btn" data-action="pl-supprimer">Supprimer</button>
       ${filtreLocal()}
     </div>
-    <p class="note-algo"><b>Liste doublement chaînée</b> : ajout en fin en O(1), déplacement et retrait en O(n), inversion en place en O(n).</p>
     ${pl.nb ? tableMorceaux(pl.morceaux, { playlist: pl.nom }) : '<p class="vide">Playlist vide : ajoutez des morceaux avec le bouton + d\'une liste.</p>'}`;
 }
 
 async function vueRecherche(q) {
   if (document.activeElement !== $("#recherche")) $("#recherche").value = q;
   const d = await api("recherche?q=" + encodeURIComponent(q));
-  const m = d.mesures;
-  const badge = $("#badge-algo");
-  if (m.abr_us !== undefined) {
-    badge.innerHTML = `ABR <b>${m.abr_us} µs</b> · naïve ${m.naive_us} µs · hauteur ${m.hauteur_abr}`;
-    badge.hidden = false;
-  }
   vue.innerHTML = `
     <h1 class="h-display" style="font-size:44px">Résultats pour « ${h(q)} »</h1>
-    <p class="note-algo">Nom d'artiste exact : <b>ABR</b> (${m.abr_us} µs, ${m.trouve_par_abr} morceau(x)) contre <b>recherche naïve</b> O(n) (${m.naive_us} µs). Titres : parcours naïf (${m.titre_us} µs).</p>
     ${d.artistes.length ? `<section class="section"><div class="section-head"><h2>Artistes</h2></div><div class="grille">${d.artistes.map((a) => carteArtiste(a)).join("")}</div></section>` : ""}
     <section class="section"><div class="section-head"><h2>Morceaux</h2></div>${tableMorceaux(d.morceaux)}</section>`;
 }
@@ -225,11 +216,11 @@ async function vueRecherche(q) {
 async function vueP60(genre = "") {
   vue.innerHTML = `
     <h1 class="h-display">Playlist de 60 minutes</h1>
-    <p class="sous-titre">Choisir des morceaux dont la durée totale tient dans la limite, en maximisant la popularité.</p>
+    <p class="sous-titre">Les morceaux les plus écoutés, réunis pour remplir la durée choisie à la seconde près.</p>
     <div class="p60-ctrl">
       <label>Genre <select id="p60-genre"><option value="">Tous</option>${GENRES.map((g) => `<option ${g === genre ? "selected" : ""}>${g}</option>`).join("")}</select></label>
       <label>Durée <input id="p60-min" type="range" min="15" max="120" step="5" value="60"> <output id="p60-out">60 min</output></label>
-      <button class="pill-btn violet" id="p60-go">Calculer</button>
+      <button class="pill-btn violet" id="p60-go">Composer</button>
     </div>
     <div id="p60-res"></div>`;
   const range = $("#p60-min");
@@ -241,30 +232,23 @@ async function vueP60(genre = "") {
 async function calculerP60() {
   const genre = $("#p60-genre").value, minutes = $("#p60-min").value;
   const res = $("#p60-res");
-  res.innerHTML = '<p class="vide">Calcul…</p>';
+  res.innerHTML = '<p class="vide">Composition…</p>';
   const d = await api(`playlist60?minutes=${minutes}${genre ? "&genre=" + encodeURIComponent(genre) : ""}`);
-  const col = (cle, nom, desc) => {
-    const r = d[cle];
-    const gagne = r.score >= d[cle === "dp" ? "glouton" : "dp"].score;
-    return `<div class="duo-col${gagne && cle === "dp" ? " gagnant" : ""}">
-      <h3>${nom}</h3><p class="sous-titre">${desc}</p>
+  const r = d.dp, ids = r.morceaux.map((m) => m.id).join(",");
+  res.innerHTML = `
+    <div class="duo-col solo">
       <div class="stats">
         <div class="stat"><b>${mmss(r.duree)}</b><span>sur ${mmss(d.limite)}</span></div>
-        <div class="stat"><b>${nf.format(r.score)}</b><span>popularité</span></div>
         <div class="stat"><b>${r.morceaux.length}</b><span>morceaux</span></div>
-        <div class="stat"><b>${r.ms} ms</b><span>calcul</span></div>
+        <div class="stat"><b>${nf.format(r.score)}</b><span>écoutes cumulées</span></div>
       </div>
       <div class="jauge"><div style="width:${(100 * r.duree / d.limite).toFixed(1)}%"></div></div>
-      <div style="display:flex;gap:10px;margin-bottom:12px" data-suite="${r.morceaux.map((m) => m.id).join(",")}">
+      <div style="display:flex;gap:10px;margin-bottom:12px" data-suite="${ids}">
         <button class="pill-btn violet" data-action="jouer-tout">${I.play} Écouter</button>
-        ${cle === "dp" ? `<button class="pill-btn" data-action="p60-enregistrer" data-ids="${r.morceaux.map((m) => m.id).join(",")}">${I.plus} Enregistrer</button>` : ""}
+        <button class="pill-btn" data-action="p60-enregistrer" data-ids="${ids}">${I.plus} Enregistrer</button>
       </div>
       <div class="mini-liste">${r.morceaux.map((m) => `<div class="m"><img loading="lazy" src="${h(m.pochette)}" alt=""><div class="x"><div>${h(m.titre)}</div><div class="a">${h(m.artiste)}</div></div><span class="muted">${mmss(m.duree)}</span></div>`).join("")}</div>
     </div>`;
-  };
-  res.innerHTML = `
-    <p class="note-algo">${d.candidats} candidats. Le <b>glouton</b> trie par popularité/seconde en O(n log n), sans garantie. La <b>programmation dynamique</b> (sac à dos 0/1) est optimale en O(n·W).</p>
-    <div class="duo">${col("glouton", "Glouton", "Meilleur ratio d'abord")}${col("dp", "Programmation dynamique", "Optimum exact")}</div>`;
 }
 
 async function vueExplorer() {
@@ -274,25 +258,25 @@ async function vueExplorer() {
   vue.innerHTML = `
     <h1 class="h-display">Explorer</h1>
     <section class="section">
-      <div class="section-head"><h2>Communautés d'artistes</h2><p>Propagation d'étiquettes sur le graphe des co-écoutes</p></div>
+      <div class="section-head"><h2>Familles d'artistes</h2><p>Les artistes que les mêmes personnes écoutent ensemble</p></div>
       <div class="comms">${comms.map((c) => `
-        <div class="comm"><h3>${h(c.genre)}</h3><p class="sous-titre">${c.artistes.length} artistes · ${Math.round(c.purete * 100)} % du genre dominant</p>
+        <div class="comm"><h3>${h(c.genre)}</h3><p class="sous-titre">${c.artistes.length} artistes</p>
           <div class="avatars">${c.artistes.map((x) => `<a href="${lienArtiste(x.nom)}" title="${h(x.nom)}"><img loading="lazy" src="${h(x.pochette)}" alt="${h(x.nom)}"></a>`).join("")}</div>
         </div>`).join("")}</div>
     </section>
     <section class="section">
-      <div class="section-head"><h2>Chemin entre deux artistes</h2><p>Dijkstra · coût d'une arête = 1 / auditeurs en commun</p></div>
+      <div class="section-head"><h2>D'un artiste à l'autre</h2><p>Passe d'un univers à un autre, de proche en proche</p></div>
       <div class="chemin-form">
         <select id="ch-de" class="champ">${opt(de)}</select><span>→</span>
         <select id="ch-a" class="champ">${opt(a)}</select>
-        <button class="pill-btn violet" id="ch-go">Trouver le chemin</button>
+        <button class="pill-btn violet" id="ch-go">Relier</button>
       </div>
       <div id="ch-res"></div>
     </section>`;
   const go = async () => {
     const r = await api(`chemin?de=${encodeURIComponent($("#ch-de").value)}&a=${encodeURIComponent($("#ch-a").value)}`);
     $("#ch-res").innerHTML = r.chemin.length
-      ? `<div class="chemin">${r.chemin.map((x) => `<a href="${lienArtiste(x.nom)}"><img src="${h(x.pochette)}" alt="">${h(x.nom)}</a>`).join('<span class="fleche">→</span>')}</div><p class="sous-titre">${r.chemin.length - 1} étape(s), coût ${r.cout}</p>`
+      ? `<div class="chemin">${r.chemin.map((x) => `<a href="${lienArtiste(x.nom)}"><img src="${h(x.pochette)}" alt="">${h(x.nom)}</a>`).join('<span class="fleche">→</span>')}</div><p class="sous-titre">${r.chemin.length - 1} étape(s)</p>`
       : '<p class="vide">Aucun chemin : ces artistes ne sont pas reliés.</p>';
   };
   $("#ch-go").onclick = go;
@@ -312,14 +296,14 @@ async function vueFile() {
 function blocFile(e) {
   return `
     <h3>En cours</h3>${e.en_cours ? itemQ(e.en_cours) : '<p class="vide">Rien en lecture.</p>'}
-    <h3>À venir <span class="struct">pile · file de priorité · file FIFO</span></h3>
+    <h3>À venir</h3>
     ${e.a_venir.length ? e.a_venir.map((m) => itemQ(m)).join("") : '<p class="vide">La file est vide.</p>'}`;
 }
 function blocHistorique(e) {
   return `
-    <h3>Historique <span class="struct">pile LIFO</span></h3>
+    <h3>Historique</h3>
     ${e.historique.length ? e.historique.map((m) => itemQ(m)).join("") : '<p class="vide">Aucun morceau écouté.</p>'}
-    <h3>Mon top 10 <span class="struct">table de hachage + tas</span></h3>
+    <h3>Mon top 10</h3>
     ${e.mon_top.length ? e.mon_top.map((m) => itemQ(m, `<span class="nb">${m.ecoutes}×</span>`)).join("") : '<p class="vide">Écoutez des morceaux pour le remplir.</p>'}`;
 }
 
@@ -338,7 +322,6 @@ async function routeur() {
   const arg = decodeURIComponent(rest.join("/"));
   $$(".nav a").forEach((a) => a.classList.toggle("actif", a.dataset.nav === (nom || "accueil")));
   $$(".side-playlists a").forEach((a) => a.classList.toggle("actif", nom === "playlist" && a.dataset.nom === arg));
-  if (nom !== "recherche") { $("#badge-algo").hidden = true; }
   const f = routes[nom] || vueAccueil;
   try {
     await f(arg);
@@ -401,7 +384,7 @@ async function chargerAudio(m) {
     audio.src = url;
     audio.play().catch(() => majIconePlay(false));
   } else {
-    $("#p-info").textContent = "lecture simulée";
+    $("#p-info").textContent = "extrait indisponible";
     audio.removeAttribute("src");
     demarrerSim();
   }
@@ -497,10 +480,10 @@ async function action(nom, el) {
     }
     case "ensuite":
       majLecteur(await api("lecteur/ensuite", { id }));
-      return toast("Lu juste après le morceau en cours (file de priorité)");
+      return toast("Lu juste après le morceau en cours");
     case "file":
       majLecteur(await api("lecteur/file", { id }));
-      return toast("Ajouté à la fin de la file d'attente (FIFO)");
+      return toast("Ajouté à la fin de la file d'attente");
     case "suivant":
       return majLecteur(await api("lecteur/suivant", {}));
     case "precedent":

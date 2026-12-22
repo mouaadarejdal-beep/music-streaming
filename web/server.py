@@ -100,6 +100,32 @@ class Application:
             ],
         }
 
+    def vitrine(self):
+        """Données de la page d'accueil publique : chiffres et pochettes uniques."""
+        vues, morceaux = set(), []
+        for m in self.catalogue:
+            if m.pochette and m.pochette not in vues:
+                vues.add(m.pochette)
+                morceaux.append({"id": m.id, "titre": m.titre, "artiste": m.artiste,
+                                 "genre": m.genre, "pochette": m.pochette})
+        self.rng.shuffle(morceaux)
+        top = self.moteur.top_morceaux(5)
+        popularite = lambda m: self.moteur.ecoutes.get(m.id, 0) + 1
+        p60 = playlist_optimale(self.catalogue[:120], 3600, popularite)
+        return {
+            "stats": {
+                "morceaux": len(self.catalogue),
+                "artistes": self.abr.nb_artistes,
+                "genres": len(GENRES),
+                "ecoutes": sum(self.moteur.ecoutes.valeurs()),
+            },
+            "par_genre": {g: sum(1 for m in self.catalogue if m.genre == g) for g in GENRES},
+            "pochettes": morceaux,
+            "artistes": [a for a, _ in self._artistes_populaires(24)],
+            "top": [morceau_json(m, n) for m, n in top],
+            "p60": {"duree": p60[1], "nb": len(p60[0]), "limite": 3600},
+        }
+
     def _artistes_populaires(self, k):
         from player.heap import top_k
 
@@ -312,6 +338,8 @@ class Gestionnaire(SimpleHTTPRequestHandler):
         chemin = url.path[len("/api/"):]
         try:
             with app.verrou:
+                if chemin == "vitrine":
+                    return self._json(app.vitrine())
                 if chemin == "accueil":
                     return self._json(app.accueil())
                 if chemin == "recherche":
