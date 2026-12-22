@@ -10,6 +10,7 @@ ABR et recherche naïve (catalog/), lecteur, file, pile, playlists chaînées, t
 import argparse
 import csv
 import json
+import os
 import random
 import threading
 import time
@@ -436,10 +437,13 @@ class Gestionnaire(SimpleHTTPRequestHandler):
 
 def main():
     p = argparse.ArgumentParser(description="Serveur de l'application musicale")
-    p.add_argument("--port", type=int, default=8000)
+    # Un hébergeur (Render…) fournit le port dans la variable PORT et demande
+    # d'écouter sur toutes les interfaces : --host 0.0.0.0.
+    p.add_argument("--port", type=int, default=int(os.environ.get("PORT", 8000)))
+    p.add_argument("--host", default="127.0.0.1")
     args = p.parse_args()
     Gestionnaire.app = Application()
-    serveur = ThreadingHTTPServer(("127.0.0.1", args.port), Gestionnaire)
+    serveur = ThreadingHTTPServer((args.host, args.port), Gestionnaire)
     print(f"Application prête : http://localhost:{args.port}  (Ctrl+C pour arrêter)")
     try:
         serveur.serve_forever()
