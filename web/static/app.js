@@ -10,7 +10,27 @@ const nf = new Intl.NumberFormat("fr-FR");
 const lienArtiste = (a) => `#/artiste/${encodeURIComponent(a)}`;
 const GENRES = ["Pop", "Rock", "Jazz", "Hip-Hop", "Classical", "Electronic"];
 
-async function api(chemin, corps) {
+/* Le lecteur (file, historique, playlists) appartient au visiteur : son état est
+   gardé ici, envoyé avec chaque action, et le serveur renvoie l'état mis à jour. */
+const CLE_SESSION = "music-streaming-session";
+let session = null;
+try { session = JSON.parse(localStorage.getItem(CLE_SESSION)); } catch { /* stockage indisponible */ }
+let derniereAction = Promise.resolve();
+
+function api(chemin, corps) {
+  if (!/^(lecteur|playlists)(\/|$)/.test(chemin)) return requete(chemin, corps);
+  // Une action à la fois : chacune part de l'état laissé par la précédente.
+  const action = derniereAction.then(async () => {
+    const r = await requete(chemin, { ...corps, session });
+    session = r.session;
+    try { localStorage.setItem(CLE_SESSION, JSON.stringify(session)); } catch { /* idem */ }
+    return r.donnees;
+  });
+  derniereAction = action.catch(() => {});
+  return action;
+}
+
+async function requete(chemin, corps) {
   const opts = corps ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps) } : {};
   const r = await fetch("/api/" + chemin, opts);
   const d = await r.json();

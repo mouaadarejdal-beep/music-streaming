@@ -30,6 +30,7 @@ python -m benchmarks.run --max 1000000  # mesures de performance (tableaux Markd
 | `catalog/` | **Piste 1** : recherche naïve, ABR par artiste, tri fusion, fusion multi-serveurs |
 | `player/` | **Piste 2** : file FIFO, pile, playlist doublement chaînée, tas et top-k, table de hachage, `Lecteur` |
 | `recommendation/` | **Piste 3** : playlist gloutonne, playlist optimale de 60 min (DP), graphe (Dijkstra, communautés), moteur de recommandation |
+| `api/index.py`, `vercel.json` | déploiement sur Vercel : pages statiques et une fonction Python pour `/api` |
 | `web/` | application web : serveur `http.server` (API JSON branchée sur nos algorithmes) et interface HTML/CSS/JS (lecteur, playlists, playlist 60 min, explorer, quiz) |
 | `benchmarks/run.py` | comparaison des performances |
 | `tests/` | tests unitaires |

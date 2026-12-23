@@ -110,8 +110,16 @@ class FilePriorite:
 
     def en_ordre(self):
         """Éléments dans l'ordre où ils sortiraient, sans modifier la file. O(n log n)."""
+        return [element for element, _ in self.avec_priorites()]
+
+    def avec_priorites(self):
+        """Comme `en_ordre`, mais renvoie des couples (élément, priorité). O(n log n)."""
         copie = Tas(cle=self._tas._cle, min=False, elements=self._tas._t)
-        return [copie.extraire()[2] for _ in range(len(copie))]
+        couples = []
+        while not copie.est_vide():
+            priorite, _, element = copie.extraire()
+            couples.append((element, priorite))
+        return couples
 
     def __len__(self):
         return len(self._tas)

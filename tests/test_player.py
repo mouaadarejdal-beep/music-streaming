@@ -1,4 +1,5 @@
 import random
+import json
 import unittest
 
 from models import Morceau
@@ -175,6 +176,39 @@ class TestTableHachage(unittest.TestCase):
         self.assertNotEqual(hacher("ab"), hacher("ba"))
         with self.assertRaises(TypeError):
             hacher([1])
+
+
+class TestSauvegardeLecteur(unittest.TestCase):
+    def test_aller_retour(self):
+        par_id = {i: m(i) for i in range(12)}
+        lec = Lecteur()
+        lec.creer_playlist("P", [par_id[3], par_id[1]])
+        for i in range(5):
+            lec.ajouter_a_la_file(par_id[i])
+        for _ in range(4):
+            lec.suivant()
+        lec.precedent()
+        lec.precedent()
+        lec.jouer_ensuite(par_id[8], 1)
+        lec.jouer_ensuite(par_id[9], 5)
+        lec.jouer_ensuite(par_id[10], 1)
+        etat = json.loads(json.dumps(lec.exporter()))
+        copie = Lecteur.restaurer(etat, par_id)
+        self.assertEqual(copie.exporter(), lec.exporter())
+        self.assertEqual([x.id for x in copie.playlists["P"]], [3, 1])
+        self.assertEqual(copie.top(3), lec.top(3))
+        suite = [lec.suivant() for _ in range(7)]
+        self.assertEqual([copie.suivant() for _ in range(7)], suite)
+        self.assertEqual([x.id for x in suite[:6]], [2, 3, 9, 8, 10, 4])
+        self.assertEqual(copie.precedent(), lec.precedent())
+
+    def test_ids_inconnus_ignores(self):
+        etat = Lecteur().exporter()
+        etat.update(en_cours=99, file=[99, 1], playlists=[["P", [99, 1]]])
+        copie = Lecteur.restaurer(etat, {1: m(1)})
+        self.assertIsNone(copie.en_cours)
+        self.assertEqual([x.id for x in copie.file], [1])
+        self.assertEqual(len(copie.playlists["P"]), 1)
 
 
 class TestLecteur(unittest.TestCase):

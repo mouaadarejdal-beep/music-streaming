@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "web/static",
+  "regions": ["cdg1"],
+  "functions": {
+    "api/index.py": { "includeFiles": "data/morceaux.csv", "excludeFiles": "{docs/**,tests/**,benchmarks/**,data/pochettes/**}" }
+  },
+  "rewrites": [{ "source": "/api/:route*", "destination": "/api/index?_route=:route*" }]
+}

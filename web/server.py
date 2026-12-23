@@ -5,6 +5,11 @@ Lancer depuis la racine du projet :  python -m web.server   puis ouvrir http://l
 Toutes les réponses /api/... sont calculées par nos propres algorithmes :
 ABR et recherche naïve (catalog/), lecteur, file, pile, playlists chaînées, tas
 (player/), DP, glouton et graphe des goûts (recommendation/).
+
+Le serveur ne garde rien par visiteur : le navigateur conserve l'état du lecteur
+(file, historique, playlists) et l'envoie à chaque action ; nos structures sont
+reconstruites à partir de lui. L'application marche ainsi aussi sur un hébergeur
+sans mémoire entre deux requêtes (Vercel, voir api/index.py).
 """
 
 import argparse
@@ -56,11 +61,11 @@ def chrono_us(f, *args):
 
 
 class Application:
-    """État partagé du serveur : catalogue, index, moteur et lecteur de l'utilisateur."""
+    """Données communes à tous les visiteurs : catalogue, index et moteur."""
 
     def __init__(self, seed=42):
         self.verrou = threading.Lock()
-        self.rng = random.Random(seed)
+        self.rng = random.Random()  # quiz différents à chaque démarrage
         self.catalogue = charger_catalogue()
         self.par_id = {m.id: m for m in self.catalogue}
         with open(CHEMIN_CSV, encoding="utf-8", newline="") as f:
@@ -73,9 +78,7 @@ class Application:
         self.moteur = MoteurRecommandation(self.catalogue, historique)
         self.utilisateur = self.utilisateurs[0]
 
-        self.lecteur = Lecteur()
-        favoris = [m for m in self.catalogue if m.artiste in self.utilisateur.artistes_favoris][:8]
-        self.lecteur.creer_playlist("Mes favoris", favoris)
+        self.favoris = [m for m in self.catalogue if m.artiste in self.utilisateur.artistes_favoris][:8]
         self._previews = {}  # id -> (url, instant)
 
     # --- catalogue ----------------------------------------------------
@@ -288,8 +291,18 @@ class Application:
         return url
 
     # --- lecteur --------------------------------------------------------
-    def etat_lecteur(self):
-        lec = self.lecteur
+    def ouvrir_lecteur(self, session):
+        """Lecteur du visiteur, reconstruit depuis sa session, ou neuf si elle est absente ou illisible."""
+        if session:
+            try:
+                return Lecteur.restaurer(session, self.par_id)
+            except (KeyError, TypeError, ValueError):
+                pass
+        lec = Lecteur()
+        lec.creer_playlist("Mes favoris", self.favoris)
+        return lec
+
+    def etat_lecteur(self, lec):
         return {
             "en_cours": morceau_json(lec.en_cours) if lec.en_cours else None,
             "a_venir": [morceau_json(m) for m in lec.a_rejouer]
@@ -299,12 +312,12 @@ class Application:
             "mon_top": [morceau_json(m, n) for m, n in lec.top(10)],
         }
 
-    def playlists(self):
+    def playlists(self, lec):
         return [
             {"nom": nom, "duree": pl.duree_totale(), "nb": len(pl),
              "pochette": pl[0].pochette if len(pl) else "",
              "morceaux": [morceau_json(m) for m in pl]}
-            for nom, pl in sorted(self.lecteur.playlists.items(), key=lambda x: x[0].lower())
+            for nom, pl in sorted(lec.playlists.items(), key=lambda x: x[0].lower())
         ]
 
 
@@ -362,10 +375,6 @@ class Gestionnaire(SimpleHTTPRequestHandler):
                 if chemin == "quiz":
                     r = app.quiz(q.get("artiste"), q.get("genre"))
                     return self._json(r) if r else self._json({"erreur": "pas assez de morceaux"}, 400)
-                if chemin == "lecteur":
-                    return self._json(app.etat_lecteur())
-                if chemin == "playlists":
-                    return self._json(app.playlists())
             if chemin == "extrait":  # hors verrou : appel réseau
                 return self._json({"url": app.extrait(int(q.get("id", -1)))})
         except Exception as e:  # erreur inattendue : on la renvoie au navigateur
@@ -373,15 +382,21 @@ class Gestionnaire(SimpleHTTPRequestHandler):
         self._json({"erreur": "route inconnue"}, 404)
 
     def do_POST(self):
+        """Actions du lecteur. Corps : paramètres + `session` ; réponse : {donnees, session}."""
         url = urllib.parse.urlparse(self.path)
         chemin = url.path[len("/api/"):]
         app = self.app
         try:
             d = self._corps()
             with app.verrou:
-                lec = app.lecteur
+                lec = app.ouvrir_lecteur(d.get("session"))
+                repondre = lambda donnees: self._json({"donnees": donnees, "session": lec.exporter()})
                 m = app.par_id.get(d.get("id")) if "id" in d else None
-                if chemin == "lecteur/jouer":  # joue tout de suite, puis la suite donnée
+                if chemin == "lecteur":
+                    pass  # simple lecture de l'état
+                elif chemin == "playlists":
+                    return repondre(app.playlists(lec))
+                elif chemin == "lecteur/jouer":  # joue tout de suite, puis la suite donnée
                     lec.file.vider()
                     lec.a_rejouer = Pile()
                     ids = d.get("suite") or [d["id"]]
@@ -402,10 +417,10 @@ class Gestionnaire(SimpleHTTPRequestHandler):
                     nom = d.get("nom", "").strip() or "Nouvelle playlist"
                     if nom not in lec.playlists:
                         lec.creer_playlist(nom)
-                    return self._json(app.playlists())
+                    return repondre(app.playlists(lec))
                 elif chemin == "playlists/depuis":  # enregistre une playlist générée (DP)
                     lec.creer_playlist(d["nom"], [app.par_id[i] for i in d["ids"]])
-                    return self._json(app.playlists())
+                    return repondre(app.playlists(lec))
                 elif chemin.startswith("playlists/"):
                     action = chemin.split("/", 1)[1]
                     pl = lec.playlists.get(d.get("nom"))
@@ -426,11 +441,11 @@ class Gestionnaire(SimpleHTTPRequestHandler):
                         lec.a_rejouer = Pile()
                         lec.charger_playlist(pl)
                         lec.suivant()
-                        return self._json(app.etat_lecteur())
-                    return self._json(app.playlists())
+                        return repondre(app.etat_lecteur(lec))
+                    return repondre(app.playlists(lec))
                 else:
                     return self._json({"erreur": "route inconnue"}, 404)
-                return self._json(app.etat_lecteur())
+                return repondre(app.etat_lecteur(lec))
         except Exception as e:
             return self._json({"erreur": str(e)}, 500)
 
