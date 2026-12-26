@@ -73,7 +73,7 @@ function tableMorceaux(morceaux, { ecoutes = false, playlist = null } = {}) {
     <tr class="ligne${m.id === enCours ? " en-cours" : ""}" data-id="${m.id}" data-filtre="${h((m.titre + " " + m.artiste + " " + m.album).toLowerCase())}">
       <td class="num">${i + 1}</td>
       <td class="t-cov"><img loading="lazy" src="${h(m.pochette)}" alt=""><button data-action="jouer" aria-label="Lire ${h(m.titre)}">${I.play}</button></td>
-      <td class="titre" title="${h(m.titre)}">${h(m.titre)}</td>
+      <td class="titre" title="${h(m.titre)}">${h(m.titre)}<a class="t-artiste" href="${lienArtiste(m.artiste)}">${h(m.artiste)}</a></td>
       <td class="acts">
         <button data-action="ensuite" title="Lire ensuite">${I.ensuite}</button>
         <button data-action="file" title="Ajouter à la file d'attente">${I.file}</button>
@@ -87,7 +87,7 @@ function tableMorceaux(morceaux, { ecoutes = false, playlist = null } = {}) {
       <td class="duree">${mmss(m.duree)}</td>
     </tr>`).join("");
   return `
-    <table class="table" data-suite="${morceaux.map((m) => m.id).join(",")}" ${playlist ? `data-playlist="${h(playlist)}"` : ""}>
+    <table class="table" data-suite="${morceaux.map((m) => m.id).join(",")}" ${playlist ? `data-playlist="${h(playlist)}"` : ""}${ecoutes ? " data-ecoutes" : ""}>
       <thead><tr><th class="num">#</th><th></th><th>Titre</th><th></th><th>Artiste</th><th>Album</th>${ecoutes ? "<th>Écoutes</th>" : ""}<th>Durée</th></tr></thead>
       <tbody>${lignes}</tbody>
     </table>`;
@@ -137,6 +137,12 @@ async function vueAccueil() {
       <button class="pill-btn violet" data-action="quiz-ouvrir">${I.quiz} Lancer un quiz</button>
     </section>
 
+    <section class="section mobile-seul">
+      <div class="side-head"><h2>Playlists</h2>
+        <button class="icon-btn" data-action="playlist-creer" aria-label="Créer une playlist">${I.plus}</button></div>
+      <div class="side-playlists"></div>
+    </section>
+
     <section class="section">
       <div class="section-head"><h2>Top 10 des écoutes</h2><p>Les morceaux les plus écoutés en ce moment</p></div>
       <div class="top10" data-suite="${suiteTop}">
@@ -163,6 +169,7 @@ async function vueAccueil() {
       <div class="section-head"><h2>Genres</h2></div>
       <div class="genres">${d.genres.map((g) => `<a class="genre g-${h(g.nom)}" href="#/genre/${encodeURIComponent(g.nom)}">${h(g.nom)}<img src="${h(g.pochette)}" alt=""></a>`).join("")}</div>
     </section>`;
+  majSidePlaylists();
 }
 
 function hero({ kicker, titre, pochette, meta, sous }) {
@@ -449,11 +456,12 @@ function majTiroir() {
 
 function majSidePlaylists() {
   const actif = decodeURIComponent((location.hash.match(/^#\/playlist\/(.*)$/) || [])[1] || "");
-  $("#side-playlists").innerHTML = playlists.map((p) => `
+  const html = playlists.map((p) => `
     <a href="#/playlist/${encodeURIComponent(p.nom)}" data-nom="${h(p.nom)}" class="${p.nom === actif ? "actif" : ""}">
       ${p.pochette ? `<img class="cov" src="${h(p.pochette)}" alt="">` : `<span class="cov">${I.coeur}</span>`}
       <span>${h(p.nom)}<small>${p.nb} morceaux</small></span>
     </a>`).join("");
+  $$(".side-playlists").forEach((el) => (el.innerHTML = html));
 }
 
 /* ================= menu contextuel ================= */
